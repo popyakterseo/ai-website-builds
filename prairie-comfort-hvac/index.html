@@ -46,7 +46,7 @@
   .logo span { display:inline-grid; place-items:center; width:34px; height:34px; border-radius:8px; background:linear-gradient(135deg,var(--red) 50%,#2a7fd4 50%); color:#fff; font-size:.8rem; }
   .menu { display:flex; gap:22px; font-size:.95rem; color:var(--muted); }
   .phone { background:var(--navy); color:#fff; padding:10px 14px; font-size:.92rem; border-radius:8px; font-weight:700; white-space:nowrap; }
-  .hero { background:linear-gradient(120deg,var(--navy) 0%,#1d4b78 100%); color:#fff; padding:80px 0; }
+  .hero { background:linear-gradient(110deg,rgba(15,42,68,.95) 35%,rgba(15,42,68,.6)),url('https://images.pexels.com/photos/5463575/pexels-photo-5463575.jpeg?auto=compress&cs=tinysrgb&w=1600') center/cover; color:#fff; padding:80px 0; }
   .hero .wrap { display:grid; grid-template-columns:1.2fr 1fr; gap:48px; align-items:center; }
   .hero h1 { font-size:clamp(2rem,4.6vw,3.1rem); line-height:1.12; }
   .hero p { color:#cfe0f1; font-size:1.1rem; margin:18px 0 26px; max-width:540px; }
@@ -66,7 +66,8 @@
   h2.t { font-size:clamp(1.6rem,3vw,2.1rem); color:var(--navy); }
   .sub { color:var(--muted); margin:8px 0 34px; max-width:640px; }
   .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:18px; }
-  .card { border:1px solid var(--line); border-radius:14px; padding:26px; background:#fff; }
+  .card { border:1px solid var(--line); border-radius:14px; padding:26px; background:#fff; overflow:hidden; }
+  .card .ph { display:block; width:calc(100% + 52px); margin:-26px -26px 16px; height:160px; object-fit:cover; background:#e5e7eb; }
   .card .ic { width:44px; height:44px; border-radius:10px; display:grid; place-items:center; font-size:1.3rem; margin-bottom:14px; }
   .heat .ic { background:#fde8e9; } .cool .ic { background:var(--ice); }
   .card h3 { color:var(--navy); margin-bottom:6px; }
@@ -144,12 +145,12 @@
     <h2 class="t">Heating and cooling services</h2>
     <p class="sub">Each service has its own page on the full site, so Google and customers find exactly what they need.</p>
     <div class="grid">
-      <div class="card heat"><div class="ic">&#128293;</div><h3>Furnace Repair</h3><p>No heat, short cycling or strange noises fixed fast, with parts on the truck.</p><a class="more" href="#book">Book repair</a></div>
-      <div class="card heat"><div class="ic">&#127968;</div><h3>Furnace Installation</h3><p>High-efficiency gas furnaces sized properly for your home.</p><a class="more" href="#book">Get a quote</a></div>
-      <div class="card cool"><div class="ic">&#10052;</div><h3>AC Repair and Install</h3><p>Central air repair, replacement and new installs before summer heat.</p><a class="more" href="#book">Book service</a></div>
-      <div class="card cool"><div class="ic">&#9851;</div><h3>Cold-Climate Heat Pumps</h3><p>Heat and cool with one system, with furnace backup for minus 30 days.</p><a class="more" href="#book">Learn more</a></div>
-      <div class="card heat"><div class="ic">&#128295;</div><h3>Maintenance Plans</h3><p>Yearly tune-ups, priority booking and 15% off repairs.</p><a class="more" href="#book">Join the plan</a></div>
-      <div class="card cool"><div class="ic">&#128168;</div><h3>Indoor Air Quality</h3><p>Humidifiers, HRVs and filtration for dry prairie winters.</p><a class="more" href="#book">Ask us</a></div>
+      <div class="card heat"><img class="ph" src="https://images.pexels.com/photos/32497161/pexels-photo-32497161.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Technician servicing home heating equipment" loading="lazy" width="800" height="533"><h3>Furnace Repair</h3><p>No heat, short cycling or strange noises fixed fast, with parts on the truck.</p><a class="more" href="#book">Book repair</a></div>
+      <div class="card heat"><img class="ph" src="https://images.pexels.com/photos/36077581/pexels-photo-36077581.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Hand adjusting a modern thermostat" loading="lazy" width="800" height="533"><h3>Furnace Installation</h3><p>High-efficiency gas furnaces sized properly for your home.</p><a class="more" href="#book">Get a quote</a></div>
+      <div class="card cool"><img class="ph" src="https://images.pexels.com/photos/6471912/pexels-photo-6471912.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Technician checking refrigerant gauges" loading="lazy" width="800" height="533"><h3>AC Repair and Install</h3><p>Central air repair, replacement and new installs before summer heat.</p><a class="more" href="#book">Book service</a></div>
+      <div class="card cool"><img class="ph" src="https://images.pexels.com/photos/5463576/pexels-photo-5463576.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Technician working on an outdoor heat pump unit" loading="lazy" width="800" height="533"><h3>Cold-Climate Heat Pumps</h3><p>Heat and cool with one system, with furnace backup for minus 30 days.</p><a class="more" href="#book">Learn more</a></div>
+      <div class="card heat"><img class="ph" src="https://images.pexels.com/photos/5463575/pexels-photo-5463575.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Technician maintaining an outdoor AC unit" loading="lazy" width="800" height="533"><h3>Maintenance Plans</h3><p>Yearly tune-ups, priority booking and 15% off repairs.</p><a class="more" href="#book">Join the plan</a></div>
+      <div class="card cool"><img class="ph" src="https://images.pexels.com/photos/7616651/pexels-photo-7616651.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Digital thermostat on a wall" loading="lazy" width="800" height="533"><h3>Indoor Air Quality</h3><p>Humidifiers, HRVs and filtration for dry prairie winters.</p><a class="more" href="#book">Ask us</a></div>
     </div>
   </div>
 </section>
@@ -173,7 +174,7 @@
   <div class="wrap">
     <h2 class="t">Areas we serve</h2>
     <p class="sub">Local technicians based in Regina, serving nearby communities every day.</p>
-    <div class="areas"><span>Regina</span><span>White City</span><span>Pilot Butte</span><span>Emerald Park</span><span>Lumsden</span><span>Balgonie</span><span>Grand Coulee</span></div>
+    <img src="https://images.pexels.com/photos/35501121/pexels-photo-35501121.jpeg?auto=compress&cs=tinysrgb&w=1400" alt="Snow-covered houses in winter" loading="lazy" style="width:100%;height:260px;object-fit:cover;border-radius:14px;margin-bottom:20px"><div class="areas"><span>Regina</span><span>White City</span><span>Pilot Butte</span><span>Emerald Park</span><span>Lumsden</span><span>Balgonie</span><span>Grand Coulee</span></div>
   </div>
 </section>
 
@@ -226,7 +227,7 @@
   </div>
 </section>
 
-<footer>Prairie Comfort Heating &amp; Air is a fictional business. Demo website by <a href="https://popyakterseo.github.io/" style="color:#fff">Popy Akter</a>.</footer>
+<footer>Prairie Comfort Heating &amp; Air is a fictional business. Demo website by <a href="https://popyakterseo.github.io/" style="color:#fff">Popy Akter</a>. Photos from <a href="https://www.pexels.com/" style="color:#fff">Pexels</a>.</footer>
 <a class="callbar" href="tel:+13065550119">Call 24/7: (306) 555-0119</a>
 
 <script>

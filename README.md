@@ -4,6 +4,8 @@ Demo websites for local service businesses, built with AI tools and optimised fo
 
 ## Live demos
 
+All demos on Vercel: https://ai-website-builds.vercel.app/
+
 | Site | Industry | Live link |
 |---|---|---|
 | Northridge Roofing | Roofing, Kelowna BC | https://popyakterseo.github.io/ai-website-builds/northridge-roofing/ |

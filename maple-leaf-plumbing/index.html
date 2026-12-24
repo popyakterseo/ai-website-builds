@@ -19,7 +19,7 @@ a{color:var(--c);font-weight:600;text-decoration:none}
 nav{display:flex;justify-content:space-between;align-items:center;padding:18px 0}
 nav b{font-size:1.25rem}
 .btn{display:inline-block;background:var(--c);color:#fff;padding:13px 24px;border-radius:8px}
-.hero{background:linear-gradient(135deg,var(--ink),#2f3a52);color:#fff;padding:90px 0}
+.hero{background:linear-gradient(110deg,rgba(20,24,34,.92) 30%,rgba(20,24,34,.55)),url('https://images.pexels.com/photos/6419128/pexels-photo-6419128.jpeg?auto=compress&cs=tinysrgb&w=1600') center/cover;color:#fff;padding:90px 0}
 .hero h1{font-size:clamp(2rem,5vw,3rem);line-height:1.15;max-width:700px}
 .hero p{color:#cfd5e1;margin:18px 0 28px;max-width:560px;font-size:1.1rem}
 .trust{display:flex;gap:28px;flex-wrap:wrap;margin-top:32px;font-size:.95rem;color:#dfe4ee}
@@ -27,7 +27,9 @@ section{padding:70px 0}
 h2{font-size:1.9rem;margin-bottom:10px}
 .sub{color:var(--muted);margin-bottom:34px}
 .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
-.card{background:#fff;border:1px solid #e3e6ec;border-radius:12px;padding:26px}
+.card{background:#fff;border:1px solid #e3e6ec;border-radius:12px;padding:26px;overflow:hidden}
+.card .ph{display:block;width:calc(100% + 52px);margin:-26px -26px 16px;height:170px;object-fit:cover;border-radius:12px 12px 0 0;background:#e5e7eb}
+
 .card p{color:var(--muted);margin:8px 0 14px;font-size:.95rem}
 .alt{background:var(--bg)}
 .steps .card h3::before{content:counter(s);counter-increment:s;display:inline-block;background:var(--c);color:#fff;width:30px;height:30px;border-radius:50%;text-align:center;margin-right:10px}
@@ -54,10 +56,10 @@ footer{background:var(--ink);color:#aab2c0;text-align:center;padding:28px 0;font
 <section><div class="wrap">
 <h2>Our plumbing services in Calgary, AB</h2>
 <p class="sub">Each service links to its own page so customers and Google find exactly what they need.</p>
-<div class="grid"><div class="card"><h3>Emergency Plumbing</h3><p>24/7 response for burst pipes, leaks and backups.</p><a href="#quote">Get a quote</a></div>
-<div class="card"><h3>Drain Cleaning</h3><p>Camera inspection and hydro jetting for blocked drains.</p><a href="#quote">Get a quote</a></div>
-<div class="card"><h3>Water Heaters</h3><p>Tank and tankless repair and installation.</p><a href="#quote">Get a quote</a></div>
-<div class="card"><h3>Bathroom Plumbing</h3><p>Fixtures, toilets and full renovation rough ins.</p><a href="#quote">Get a quote</a></div></div>
+<div class="grid"><div class="card"><img class="ph" src="https://images.pexels.com/photos/29226620/pexels-photo-29226620.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Plumber fitting pipes with gloved hands" loading="lazy" width="800" height="533"><h3>Emergency Plumbing</h3><p>24/7 response for burst pipes, leaks and backups.</p><a href="#quote">Get a quote</a></div>
+<div class="card"><img class="ph" src="https://images.pexels.com/photos/39885416/pexels-photo-39885416.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Plumber bending copper pipe" loading="lazy" width="800" height="533"><h3>Drain Cleaning</h3><p>Camera inspection and hydro jetting for blocked drains.</p><a href="#quote">Get a quote</a></div>
+<div class="card"><img class="ph" src="https://images.pexels.com/photos/6419128/pexels-photo-6419128.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Plumber installing steel pipes" loading="lazy" width="800" height="533"><h3>Water Heaters</h3><p>Tank and tankless repair and installation.</p><a href="#quote">Get a quote</a></div>
+<div class="card"><img class="ph" src="https://images.pexels.com/photos/34295403/pexels-photo-34295403.jpeg?auto=compress&cs=tinysrgb&w=800" alt="Modern sink and chrome faucet" loading="lazy" width="800" height="533"><h3>Bathroom Plumbing</h3><p>Fixtures, toilets and full renovation rough ins.</p><a href="#quote">Get a quote</a></div></div>
 </div></section>
 <section class="alt"><div class="wrap">
 <h2>How it works</h2><p class="sub">Simple, clear and on time.</p>
@@ -79,6 +81,6 @@ footer{background:var(--ink);color:#aab2c0;text-align:center;padding:28px 0;font
 <input placeholder="Name" required><input placeholder="Phone" type="tel" required><input placeholder="Email" type="email"><textarea rows="4" placeholder="How can we help?"></textarea>
 <button class="btn" type="submit">Request Estimate</button></form>
 </div></section>
-<footer>Maple Leaf Plumbing is a fictional business. Demo site by Popy Akter.</footer>
+<footer>Maple Leaf Plumbing is a fictional business. Demo site by Popy Akter. Photos from <a href="https://www.pexels.com/" style="color:inherit;text-decoration:underline">Pexels</a>.</footer>
 <a class="callbar" href="tel:+1-403-555-0187">Call Now: +1-403-555-0187</a>
 </body></html>

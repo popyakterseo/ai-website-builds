@@ -8,12 +8,13 @@ Demo websites for local service businesses, built with AI tools and optimised fo
 |---|---|---|
 | Northridge Roofing | Roofing, Kelowna BC | https://popyakterseo.github.io/ai-website-builds/northridge-roofing/ |
 | Maple Leaf Plumbing | Plumbing, Calgary AB | https://popyakterseo.github.io/ai-website-builds/maple-leaf-plumbing/ |
+| Prairie Comfort Heating & Air | HVAC, Regina SK | https://popyakterseo.github.io/ai-website-builds/prairie-comfort-hvac/ |
 
 ## What every build includes
 
 **SEO**
 - Title and meta description with service plus city
-- LocalBusiness schema (JSON-LD)
+- LocalBusiness schema (JSON-LD), plus FAQPage schema on the HVAC build
 - One H1 and clear H2 structure
 - Separate service cards ready to become individual service pages
 

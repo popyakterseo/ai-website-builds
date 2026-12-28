@@ -10,6 +10,7 @@ All demos on Vercel: https://ai-website-builds.vercel.app/
 |---|---|---|
 | Northridge Roofing | Roofing, Kelowna BC | https://popyakterseo.github.io/ai-website-builds/northridge-roofing/ |
 | Maple Leaf Plumbing | Plumbing, Calgary AB | https://popyakterseo.github.io/ai-website-builds/maple-leaf-plumbing/ |
+| Brightwater Dental Studio (10 pages) | Dental, Halifax NS | https://ai-website-builds.vercel.app/brightwater-dental/ |
 | Prairie Comfort Heating & Air | HVAC, Regina SK | https://popyakterseo.github.io/ai-website-builds/prairie-comfort-hvac/ |
 
 ## What every build includes

@@ -1,0 +1,786 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Trichologist in Marylebone, London | Hair Loss &amp; Scalp Clinic | Halden</title>
+<meta name="description" content="Specialist trichology clinic in Marylebone, London. Digital scalp analysis, a clear diagnosis and a personal treatment plan for hair loss, thinning and scalp conditions.">
+<link rel="canonical" href="https://ai-website-builds.vercel.app/halden-trichology/">
+<meta name="theme-color" content="#f6f1ea">
+<meta property="og:title" content="Halden Hair &amp; Scalp Clinic | Trichologist in Marylebone, London">
+<meta property="og:description" content="Digital scalp analysis and personal treatment plans for hair loss and scalp conditions.">
+<meta property="og:image" content="https://ai-website-builds.vercel.app/halden-trichology/img/hero.webp">
+<link rel="preload" as="image" href="img/hero.webp" fetchpriority="high">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":["MedicalClinic","HealthAndBeautyBusiness"],"@id":"#clinic","name":"Halden Hair & Scalp Clinic","url":"https://ai-website-builds.vercel.app/halden-trichology/","telephone":"+44-20-7946-0321","image":"https://ai-website-builds.vercel.app/halden-trichology/img/clinic.webp","priceRange":"££","address":{"@type":"PostalAddress","addressLocality":"Marylebone, London","postalCode":"W1","addressCountry":"GB"},"medicalSpecialty":"Dermatologic","availableService":[{"@type":"MedicalProcedure","name":"Digital scalp analysis"},{"@type":"MedicalTherapy","name":"Scalp therapy"},{"@type":"MedicalTherapy","name":"Low-level light therapy"}],"openingHoursSpecification":[{"@type":"OpeningHoursSpecification","dayOfWeek":["Monday","Tuesday","Wednesday","Thursday","Friday"],"opens":"09:00","closes":"19:00"},{"@type":"OpeningHoursSpecification","dayOfWeek":"Saturday","opens":"10:00","closes":"16:00"}]},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"Do I need a GP referral to see a trichologist?","acceptedAnswer":{"@type":"Answer","text":"No. You can book directly. If we find signs of a medical cause, we write to your GP or recommend a dermatologist."}},
+{"@type":"Question","name":"What happens at the first appointment?","acceptedAnswer":{"@type":"Answer","text":"A 60-minute consultation: your history, a digital scalp analysis, hair density checks and a written plan you take home."}},
+{"@type":"Question","name":"How soon will I see results?","acceptedAnswer":{"@type":"Answer","text":"Hair grows slowly, so most people judge progress at 3 to 6 months. We track it with photos at every review."}},
+{"@type":"Question","name":"Is a trichologist the same as a dermatologist?","acceptedAnswer":{"@type":"Answer","text":"No. Trichologists specialise in hair and scalp. Dermatologists are medical doctors who treat all skin conditions. We work alongside them when needed."}}
+]}]}
+</script>
+<style>
+:root{
+  --ivory:#f6f1ea; --linen:#efe7dc; --sand:#e6dacb; --paper:#fbf8f4;
+  --ink:#2e2420; --ink-2:#4a3c35; --muted:#75675e; --line:rgba(46,36,32,.12);
+  --clay:#b9785c; --clay-d:#9a5f45; --clay-l:#e9c9b8; --sage:#9fae98; --sage-l:#dfe5da;
+  --serif:"Cormorant Garamond",Georgia,serif; --sans:"DM Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --hdr:76px; --ease:cubic-bezier(.77,0,.18,1);
+}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{background:var(--ivory);overflow-x:hidden}
+body{font-family:var(--sans);color:var(--ink);background:var(--ivory);font-size:16.5px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+button{font:inherit;color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:500;line-height:1.02;letter-spacing:-.01em;color:var(--ink)}
+h1{font-size:clamp(2.9rem,5.6vw,5rem)}
+h2{font-size:clamp(2.3rem,4.2vw,3.7rem)}
+h3{font-size:1.45rem;font-weight:600}
+h1 em,h2 em{font-style:italic;color:var(--clay-d)}
+p{color:var(--muted)}
+.wrap{max-width:1240px;margin:0 auto;padding:0 32px;width:100%}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:.76rem;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:var(--clay-d)}
+.eyebrow i{width:26px;height:1px;background:currentColor}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:16px 26px;border-radius:999px;font-weight:600;font-size:.96rem;text-decoration:none;border:0;cursor:pointer;transition:transform .25s,box-shadow .25s,background .25s;white-space:nowrap}
+.btn svg{width:17px;height:17px;flex:none}
+.btn-clay{background:var(--clay);color:#fff;box-shadow:0 14px 30px -14px rgba(154,95,69,.8)}
+.btn-clay:hover{background:var(--clay-d);transform:translateY(-2px)}
+.btn-line{background:transparent;border:1px solid rgba(46,36,32,.25);color:var(--ink)}
+.btn-line:hover{border-color:var(--ink);transform:translateY(-2px)}
+.btn-sm{padding:11px 18px;font-size:.88rem}
+
+/* background */
+.grain{position:fixed;inset:0;pointer-events:none;z-index:0;opacity:.35;background:radial-gradient(1200px 700px at 85% -10%,rgba(233,201,184,.55),transparent 60%),radial-gradient(900px 600px at -10% 110%,rgba(223,229,218,.8),transparent 60%)}
+
+/* header */
+header{position:fixed;top:0;left:0;right:0;z-index:60;height:var(--hdr);background:rgba(246,241,234,.86);border-bottom:1px solid var(--line)}
+header .wrap{height:100%;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo svg{width:34px;height:34px}
+.logo b{font-family:var(--serif);font-size:1.6rem;font-weight:600;letter-spacing:.02em;display:block;line-height:1}
+.logo small{display:block;font-size:.62rem;letter-spacing:.2em;text-transform:uppercase;color:var(--muted);margin-top:3px}
+nav.main{display:flex;gap:4px}
+nav.main a{text-decoration:none;font-size:.88rem;font-weight:500;color:var(--ink-2);padding:8px 12px;border-radius:999px;transition:background .2s}
+nav.main a:hover,nav.main a.on{background:var(--linen)}
+.hcta{display:flex;align-items:center;gap:14px}
+.hcta .tel{text-decoration:none;font-weight:600;font-size:.9rem;color:var(--ink-2)}
+
+/* full-page engine */
+main{position:relative;z-index:1}
+.page{position:relative;min-height:100vh;display:flex;align-items:center;padding:calc(var(--hdr) + 30px) 0 50px;overflow:hidden}
+html.fp,html.fp body{height:100%;overflow:hidden;overscroll-behavior:none}
+html.fp body{touch-action:pan-x}
+html.fp main{position:fixed;left:0;right:0;top:0;transition:transform 1.05s var(--ease);will-change:transform;backface-visibility:hidden}
+html.fp .page{height:var(--ph,100vh);min-height:0;padding-top:calc(var(--hdr) + 22px);padding-bottom:34px}
+.measuring .in,.measuring .card{transition:none!important}
+.measuring .in{transform:none!important}
+
+/* layout per page */
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.page.flip .grid>.scene{order:-1}
+.copy h1,.copy h2{margin:16px 0 18px}
+.copy .lead{font-size:1.1rem;max-width:520px}
+.acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+
+/* entrance */
+.in{opacity:0;transform:translate3d(0,26px,0);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1)}
+.active .in{opacity:1;transform:none}
+.fp .active .in{transition-delay:.45s}.fp .active .in.d1{transition-delay:.55s}.fp .active .in.d2{transition-delay:.65s}.fp .active .in.d3{transition-delay:.75s}.fp .active .in.d4{transition-delay:.85s}
+.active .in.d1{transition-delay:.1s}.active .in.d2{transition-delay:.2s}.active .in.d3{transition-delay:.3s}.active .in.d4{transition-delay:.4s}
+
+/* 3D scene */
+.scene{position:relative;height:min(64vh,620px);perspective:1400px;perspective-origin:50% 40%}
+.stack{position:absolute;inset:0;transform-style:preserve-3d;transform:rotateY(var(--ty,0deg)) rotateX(var(--tx,0deg));transition:transform .6s cubic-bezier(.2,.7,.2,1)}
+.card{position:absolute;border-radius:28px;overflow:hidden;background:var(--sand) center/cover no-repeat;box-shadow:0 50px 90px -40px rgba(46,36,32,.55),0 0 0 1px rgba(255,255,255,.5) inset}
+.card::after{content:"";position:absolute;inset:0;background:linear-gradient(140deg,rgba(255,255,255,.28),transparent 40%);pointer-events:none}
+.key{transform:translateZ(60px) rotateY(var(--ry,-6deg)) rotateZ(var(--rz,0deg));transition:opacity .4s}
+.carry{transform:translateZ(-80px) rotateY(var(--ry,14deg)) rotateZ(var(--rz,-5deg));filter:saturate(.85);opacity:.92;transition:opacity .3s}
+.carry.hide,.key.hide{opacity:0}
+.chip3d{position:absolute;transform:translateZ(150px);background:rgba(251,248,244,.94);border:1px solid var(--line);border-radius:18px;padding:14px 16px;box-shadow:0 30px 50px -30px rgba(46,36,32,.6);display:flex;gap:12px;align-items:center;animation:float 7s ease-in-out infinite}
+.chip3d b{font-family:var(--serif);font-size:1.45rem;font-weight:600;line-height:1;display:block}
+.chip3d small{font-size:.74rem;color:var(--muted);display:block;line-height:1.3}
+.chip3d .dot{width:38px;height:38px;border-radius:12px;display:grid;place-items:center;background:var(--sage-l);color:#5d7058;flex:none}
+.chip3d .dot svg{width:20px;height:20px}
+@keyframes float{0%,100%{transform:translateZ(150px) translateY(0)}50%{transform:translateZ(150px) translateY(-10px)}}
+.ring3d{position:absolute;border-radius:50%;border:1px solid rgba(185,120,92,.35);transform:translateZ(-160px)}
+.blob{position:absolute;border-radius:50%;transform:translateZ(-220px);filter:blur(2px)}
+
+/* fly clone */
+#fly{position:fixed;inset:0;pointer-events:none;z-index:55;perspective:1400px}
+#fly .clone{position:absolute;border-radius:28px;background:center/cover no-repeat;box-shadow:0 60px 100px -40px rgba(46,36,32,.6);will-change:transform,left,top,width,height;backface-visibility:hidden}
+
+/* concern chips (hero) */
+.concern{margin-top:26px}
+.concern small{display:block;font-size:.8rem;font-weight:600;color:var(--ink-2);margin-bottom:10px}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chips button,.chips a{padding:9px 15px;border-radius:999px;border:1px solid var(--line);background:rgba(251,248,244,.8);font-size:.86rem;font-weight:500;cursor:pointer;text-decoration:none;transition:all .2s}
+.chips button:hover,.chips a:hover{border-color:var(--clay);color:var(--clay-d)}
+.chips button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+.trust{display:flex;gap:22px;flex-wrap:wrap;margin-top:30px;padding-top:22px;border-top:1px solid var(--line)}
+.trust div{font-size:.84rem;color:var(--ink-2);display:flex;align-items:center;gap:8px}
+.trust svg{width:16px;height:16px;color:var(--clay)}
+.trust b{font-family:var(--serif);font-size:1.4rem;font-weight:600;color:var(--ink)}
+
+/* concerns grid */
+.cgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:24px}
+.cc{display:flex;gap:12px;align-items:flex-start;text-align:left;padding:14px;border-radius:16px;border:1px solid var(--line);background:rgba(251,248,244,.75);cursor:pointer;transition:transform .25s,border-color .25s,box-shadow .25s}
+.cc:hover{transform:translateY(-3px);border-color:rgba(185,120,92,.45);box-shadow:0 20px 30px -24px rgba(46,36,32,.45)}
+.cc .n{font-family:var(--serif);font-size:1.25rem;color:var(--clay);line-height:1;font-weight:600}
+.cc b{display:block;font-size:.95rem;font-weight:600}
+.cc span{display:block;font-size:.82rem;color:var(--muted);line-height:1.4;margin-top:2px}
+
+/* steps */
+.steps{list-style:none;display:grid;gap:12px;margin-top:24px;counter-reset:s}
+.steps li{display:grid;grid-template-columns:44px 1fr;gap:14px;align-items:start;padding-bottom:12px;border-bottom:1px solid var(--line)}
+.steps li:last-child{border:0;padding-bottom:0}
+.steps li::before{counter-increment:s;content:"0" counter(s);font-family:var(--serif);font-size:1.6rem;color:var(--clay);line-height:1}
+.steps b{display:block;font-size:1rem}
+.steps span{font-size:.9rem;color:var(--muted)}
+
+/* treatments */
+.tlist{display:grid;gap:10px;margin-top:22px}
+.tl{display:flex;justify-content:space-between;gap:16px;align-items:center;padding:14px 18px;border-radius:16px;background:rgba(251,248,244,.75);border:1px solid var(--line);transition:transform .25s,border-color .25s}
+.tl:hover{transform:translateX(6px);border-color:rgba(185,120,92,.45)}
+.tl b{display:block;font-size:.98rem}
+.tl span{font-size:.84rem;color:var(--muted)}
+.tl em{font-style:normal;font-family:var(--serif);font-size:1.15rem;color:var(--clay-d);white-space:nowrap}
+.note{font-size:.8rem;color:var(--muted);margin-top:12px}
+
+/* trichologist */
+.quote{font-family:var(--serif);font-style:italic;font-size:1.55rem;line-height:1.3;color:var(--ink);margin:6px 0 18px;padding-left:18px;border-left:2px solid var(--clay)}
+.creds{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:20px}
+.creds div{padding:14px;border-radius:16px;background:rgba(251,248,244,.75);border:1px solid var(--line)}
+.creds b{font-family:var(--serif);font-size:1.6rem;font-weight:600;display:block;line-height:1}
+.creds small{font-size:.78rem;color:var(--muted)}
+
+/* clinic */
+.info{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:22px}
+.info div{padding:16px;border-radius:16px;background:rgba(251,248,244,.75);border:1px solid var(--line)}
+.info small{display:block;font-size:.7rem;letter-spacing:.14em;text-transform:uppercase;color:var(--clay-d);font-weight:600;margin-bottom:6px}
+.info p{font-size:.92rem;color:var(--ink-2);line-height:1.5}
+
+/* reviews + faq */
+.revs{display:grid;gap:10px;margin-top:20px}
+.rev{padding:16px 18px;border-radius:16px;background:rgba(251,248,244,.8);border:1px solid var(--line)}
+.rev .st{color:var(--clay);letter-spacing:2px;font-size:.85rem}
+.rev p{font-family:var(--serif);font-size:1.12rem;line-height:1.35;color:var(--ink);margin:4px 0 6px}
+.rev small{font-size:.78rem;color:var(--muted)}
+.rev:nth-child(3){display:none}
+.faq{margin-top:14px}
+.faq details{border-bottom:1px solid var(--line);padding:11px 0}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:12px;font-weight:600;font-size:.94rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--clay);font-size:1.2rem;line-height:1;transition:transform .3s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{font-size:.88rem;margin-top:6px}
+.sample{font-size:.74rem;color:var(--muted);margin-top:8px}
+
+/* booking */
+form.book{padding:26px;border-radius:26px;background:rgba(251,248,244,.92);border:1px solid var(--line);box-shadow:0 40px 80px -50px rgba(46,36,32,.6);margin-top:22px}
+.fld{margin-bottom:12px}
+.fld label{display:block;font-size:.78rem;font-weight:600;color:var(--ink-2);margin-bottom:6px}
+.fld input{width:100%;padding:13px 14px;border-radius:12px;border:1px solid var(--line);background:#fff;font:inherit;font-size:1rem;color:var(--ink)}
+.fld input:focus{outline:none;border-color:var(--clay);box-shadow:0 0 0 3px rgba(185,120,92,.18)}
+.fld input.bad{border-color:#b23b2e}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.err{display:none;color:#b23b2e;font-size:.84rem;font-weight:600;margin-bottom:10px}
+.fine{font-size:.76rem;color:var(--muted);text-align:center;margin-top:10px}
+.done{text-align:center;padding:10px 0}
+.done svg{width:58px;height:58px;color:var(--clay);margin:0 auto 10px;display:block}
+.done svg path{stroke-dasharray:30;stroke-dashoffset:30;animation:dr .7s .2s forwards}
+@keyframes dr{to{stroke-dashoffset:0}}
+footer{margin-top:20px;font-size:.74rem;color:var(--muted);display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+/* pager */
+.pager{position:fixed;right:24px;top:50%;transform:translateY(-50%);z-index:50;display:flex;flex-direction:column;gap:14px;align-items:flex-end}
+.pager a{display:flex;align-items:center;gap:10px;text-decoration:none;font-size:.7rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:transparent;transition:color .25s}
+.pager:hover a{color:var(--muted)}
+.pager a.on{color:var(--clay-d)}
+.pager a i{width:7px;height:7px;border-radius:50%;background:rgba(46,36,32,.22);transition:all .35s}
+.pager a.on i{height:22px;border-radius:4px;background:var(--clay)}
+.pnum{position:fixed;left:32px;bottom:24px;z-index:50;font-family:var(--serif);font-size:1.05rem;color:var(--muted)}
+.pnum b{color:var(--ink);font-weight:600}
+.bar{position:fixed;left:0;top:var(--hdr);height:2px;background:var(--clay);z-index:61;width:12.5%;transition:width 1.05s var(--ease)}
+.hint{position:absolute;left:50%;bottom:22px;transform:translateX(-50%);font-size:.66rem;letter-spacing:.24em;text-transform:uppercase;color:var(--muted);display:flex;flex-direction:column;align-items:center;gap:6px}
+.hint i{width:1px;height:34px;background:linear-gradient(var(--clay),transparent);animation:hint 2s ease-in-out infinite;transform-origin:top}
+@keyframes hint{0%{transform:scaleY(0)}60%{transform:scaleY(1)}100%{transform:scaleY(1);opacity:0}}
+.mbar{display:none}
+
+/* laptop heights */
+@media (min-width:861px) and (max-height:820px){
+  :root{--hdr:68px}
+  h1{font-size:clamp(2.6rem,4.8vw,4.2rem)}
+  h2{font-size:clamp(2rem,3.6vw,3.1rem)}
+  .copy h1,.copy h2{margin:10px 0 12px}
+  .copy .lead{font-size:1rem}
+  .acts{margin-top:20px}
+  .concern{margin-top:18px}
+  .trust{margin-top:20px;padding-top:16px}
+  .cgrid{margin-top:16px;gap:8px}
+  .cc{padding:11px 12px}
+  .steps{margin-top:16px;gap:8px}
+  .steps li{padding-bottom:8px}
+  .tlist{margin-top:14px;gap:8px}
+  .tl{padding:11px 16px}
+  .creds,.info{margin-top:14px}
+  .quote{font-size:1.35rem;margin:4px 0 12px}
+  .revs{margin-top:12px;gap:8px}
+  .rev{padding:12px 16px}
+  form.book{padding:20px;margin-top:14px}
+}
+@media (min-width:861px) and (max-height:760px){
+  form.book .fine{display:none}
+  footer{margin-top:10px}
+  .faq details{padding:8px 0}
+  .tl{padding:9px 16px}
+}
+@media (min-width:861px) and (max-height:700px){
+  .tl span{display:none}
+  .faq details:nth-child(n+4){display:none}
+  .note{margin-top:6px}
+  .copy .lead{display:none}
+  .cc span,.steps span{display:none}
+  .rev:nth-child(3){display:none}
+  .trust{display:none}
+}
+@media (max-width:1100px){nav.main{display:none}}
+
+/* mobile */
+@media (max-width:860px){
+  :root{--hdr:62px}
+  body{font-size:15px}
+  .wrap{padding:0 20px}
+  .logo small,.hcta .tel{display:none}
+  .logo b{font-size:1.35rem}
+  .page{height:100svh;min-height:0;padding:calc(var(--hdr) + 10px) 0 calc(18px + env(safe-area-inset-bottom));align-items:stretch}
+  html.fp .page{padding:calc(var(--hdr) + 10px) 0 calc(18px + env(safe-area-inset-bottom))}
+  .page>.wrap{display:flex;flex-direction:column;justify-content:center}
+  .grid{display:flex;flex-direction:column;gap:12px;height:100%;justify-content:center}
+  .scene{order:-1;height:30svh;flex:none;margin:0 auto;width:100%}
+  .page.flip .grid>.scene{order:-1}
+  h1{font-size:2.3rem}
+  h2{font-size:1.95rem}
+  .copy h1,.copy h2{margin:6px 0 8px}
+  .copy .lead{font-size:.92rem}
+  .eyebrow{font-size:.66rem}
+  .acts{margin-top:14px;gap:8px}
+  .acts .btn{flex:1;padding:13px 10px;font-size:.88rem}
+  .concern{margin-top:12px}
+  .concern small{font-size:.74rem;margin-bottom:6px}
+  .chips{gap:6px}
+  .chips button,.chips a{padding:7px 11px;font-size:.78rem}
+  .trust{display:none}
+  .chip3d{padding:9px 11px;gap:8px;border-radius:14px}
+  .chip3d b{font-size:1.1rem}
+  .chip3d small{font-size:.64rem}
+  .chip3d .dot{width:28px;height:28px}
+  .cgrid{grid-template-columns:1fr 1fr;gap:6px;margin-top:10px}
+  .cc{padding:9px 10px;gap:8px}
+  .cc b{font-size:.8rem}
+  .cc span{display:none}
+  .cc .n{font-size:1rem}
+  .steps{margin-top:10px;gap:6px}
+  .steps li{grid-template-columns:34px 1fr;gap:10px;padding-bottom:6px}
+  .steps li::before{font-size:1.2rem}
+  .steps b{font-size:.88rem}
+  .steps span{font-size:.78rem;line-height:1.35;display:block}
+  .tlist{margin-top:10px;gap:6px}
+  .tl{padding:9px 12px}
+  .tl b{font-size:.86rem}
+  .tl span{display:none}
+  .tl em{font-size:.98rem}
+  .note{font-size:.7rem;margin-top:6px}
+  .quote{font-size:1.1rem;margin:2px 0 8px;padding-left:12px}
+  .creds{margin-top:10px;gap:6px}
+  .creds div{padding:9px}
+  .creds b{font-size:1.2rem}
+  .creds small{font-size:.66rem}
+  .info{margin-top:10px;gap:6px}
+  .info div{padding:10px}
+  .info p{font-size:.78rem}
+  .info small{font-size:.6rem;margin-bottom:3px}
+  .revs{margin-top:8px;gap:6px}
+  .rev{padding:10px 12px}
+  .rev p{font-size:.95rem}
+  .rev:nth-child(n+2){display:none}
+  .faq{margin-top:6px}
+  .faq details{padding:8px 0}
+  .faq summary{font-size:.84rem}
+  form.book{padding:16px;margin-top:10px;border-radius:20px}
+  .fld{margin-bottom:8px}
+  .fld input{padding:11px 12px}
+  footer{margin-top:8px;font-size:.62rem}
+  form.book .fine{display:none}
+  #p8 .scene{height:22svh}
+  .fld label{margin-bottom:4px}
+  .pager{right:8px;gap:10px}
+  .pager a{font-size:0}
+  .pager a i{width:6px;height:6px}
+  .pager a.on i{height:16px}
+  .pnum{left:20px;bottom:calc(10px + env(safe-area-inset-bottom));font-size:.9rem}
+  .hint{bottom:calc(8px + env(safe-area-inset-bottom))}
+  .hint i{height:22px}
+}
+@media (max-width:860px) and (max-height:700px){
+  .scene{height:25svh}
+  .copy .lead{display:none}
+  .steps span{display:none}
+  .faq details:nth-child(n+3){display:none}
+  .concern{display:none}
+  #p8 .scene{height:15svh}
+  #p5 .note,#p4 .note{display:none}
+  footer{display:none}
+  .faq details:nth-child(n+2){display:none}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .in{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<div class="grain"></div>
+<div id="fly" aria-hidden="true"></div>
+<div class="bar" id="bar"></div>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+  <symbol id="i-cal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></symbol>
+  <symbol id="i-scan" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6"/><path d="M20 20l-4.5-4.5M11 8v6M8 11h6"/></symbol>
+  <symbol id="i-leaf" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M11 20A7 7 0 014 13c0-6 7-10 16-10 0 9-4 16-10 16"/><path d="M4 21c4-4 7-7 11-10"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 01-2.2 2 19.8 19.8 0 01-8.6-3.1 19.5 19.5 0 01-6-6A19.8 19.8 0 012.1 4.2 2 2 0 014.1 2h3a2 2 0 012 1.7c.1.9.4 1.8.7 2.7a2 2 0 01-.5 2.1L8 9.8a16 16 0 006 6l1.3-1.3a2 2 0 012.1-.4c.9.3 1.8.6 2.7.7a2 2 0 011.7 2z"/></symbol>
+</svg>
+
+<header>
+  <div class="wrap">
+    <a class="logo" href="#p1" aria-label="Halden Hair and Scalp Clinic, home">
+      <svg viewBox="0 0 34 34" fill="none" stroke="#9a5f45" stroke-width="1.6" stroke-linecap="round"><path d="M10 29c0-9 3-13 7-17M17 29c0-8 1-13 3-17M24 29c0-7-1-12-3-17"/><circle cx="17" cy="9" r="5.5" stroke="#2e2420"/></svg>
+      <span><b>Halden</b><small>Hair &amp; Scalp Clinic</small></span>
+    </a>
+    <nav class="main" aria-label="Main">
+      <a href="#p2">Concerns</a><a href="#p3">Scalp analysis</a><a href="#p4">Treatments</a><a href="#p5">Trichologist</a><a href="#p7">Reviews</a>
+    </nav>
+    <div class="hcta">
+      <a class="tel" href="tel:+442079460321" data-call>020 7946 0321</a>
+      <a class="btn btn-clay btn-sm" href="#p8">Book consultation</a>
+    </div>
+  </div>
+</header>
+
+<nav class="pager" id="pager" aria-label="Pages">
+  <a href="#p1" data-p="p1">Welcome<i></i></a><a href="#p2" data-p="p2">Concerns<i></i></a><a href="#p3" data-p="p3">Analysis<i></i></a><a href="#p4" data-p="p4">Treatments<i></i></a><a href="#p5" data-p="p5">Trichologist<i></i></a><a href="#p6" data-p="p6">Clinic<i></i></a><a href="#p7" data-p="p7">Reviews<i></i></a><a href="#p8" data-p="p8">Book<i></i></a>
+</nav>
+<div class="pnum" id="pnum"><b>01</b> / 08</div>
+
+<main>
+<!-- 01 HERO -->
+<section class="page" id="p1">
+  <div class="wrap grid">
+    <div class="copy">
+      <span class="eyebrow in"><i></i>Trichology clinic &middot; Marylebone, London</span>
+      <h1 class="in d1">Healthy hair starts at <em>the scalp.</em></h1>
+      <p class="lead in d2">Specialist care for hair loss, thinning and scalp conditions. A full digital scalp analysis, a clear answer and a plan made for you.</p>
+      <div class="acts in d3">
+        <a class="btn btn-clay" href="#p8"><svg><use href="#i-cal"/></svg>Book a consultation</a>
+        <a class="btn btn-line" href="#p3">How it works</a>
+      </div>
+      <div class="concern in d3"><small>What's your main concern?</small>
+        <div class="chips" id="heroChips"><button type="button" data-c="Thinning hair">Thinning</button><button type="button" data-c="Excessive shedding">Shedding</button><button type="button" data-c="Receding hairline">Receding hairline</button><button type="button" data-c="Itchy or flaky scalp">Itchy scalp</button></div>
+      </div>
+      <div class="trust in d4">
+        <div><b>4.9</b> rating (sample)</div>
+        <div><svg><use href="#i-check"/></svg>Qualified trichologists</div>
+        <div><svg><use href="#i-check"/></svg>Same-week appointments</div>
+      </div>
+    </div>
+    <div class="scene" data-tilt>
+      <div class="stack">
+        <div class="blob" style="width:70%;height:70%;left:18%;top:12%;background:radial-gradient(circle,rgba(233,201,184,.9),transparent 70%)"></div>
+        <div class="ring3d" style="width:84%;aspect-ratio:1;left:8%;top:6%"></div>
+        <div class="card carry" style="background-image:url(img/hair-strands-sm.webp);width:52%;aspect-ratio:16/10;left:2%;top:58%;--ry:16deg;--rz:-6deg"></div>
+        <div class="card key" style="background-image:url(img/hero.webp);width:58%;aspect-ratio:4/5;left:30%;top:2%;--ry:-8deg"></div>
+        <div class="chip3d" style="left:4%;top:14%"><span class="dot"><svg><use href="#i-scan"/></svg></span><span><b>60 min</b><small>first consultation</small></span></div>
+      </div>
+    </div>
+  </div>
+  <div class="hint" aria-hidden="true"><i></i><span id="hintTxt">Scroll</span></div>
+</section>
+
+<!-- 02 CONCERNS -->
+<section class="page flip" id="p2">
+  <div class="wrap grid">
+    <div class="copy">
+      <span class="eyebrow in"><i></i>Hair &amp; scalp concerns</span>
+      <h2 class="in d1">What brings <em>you in?</em></h2>
+      <p class="lead in d2">Hair loss has many causes. Finding yours is the first step. Choose a concern to start your booking.</p>
+      <div class="cgrid in d3" id="concerns">
+        <button class="cc" data-c="Thinning hair"><span class="n">01</span><span><b>Female thinning</b><span>Wider parting, less volume</span></span></button>
+        <button class="cc" data-c="Receding hairline"><span class="n">02</span><span><b>Male pattern loss</b><span>Receding or thinning crown</span></span></button>
+        <button class="cc" data-c="Excessive shedding"><span class="n">03</span><span><b>Excessive shedding</b><span>More hair in the brush or shower</span></span></button>
+        <button class="cc" data-c="Patchy hair loss"><span class="n">04</span><span><b>Patchy hair loss</b><span>Round bald patches</span></span></button>
+        <button class="cc" data-c="Itchy or flaky scalp"><span class="n">05</span><span><b>Itchy, flaky scalp</b><span>Dandruff, redness, irritation</span></span></button>
+        <button class="cc" data-c="Breakage and damage"><span class="n">06</span><span><b>Breakage &amp; damage</b><span>Dry, brittle or snapping hair</span></span></button>
+      </div>
+    </div>
+    <div class="scene" data-tilt>
+      <div class="stack">
+        <div class="blob" style="width:70%;height:70%;left:12%;top:16%;background:radial-gradient(circle,rgba(223,229,218,.95),transparent 70%)"></div>
+        <div class="card carry" style="background-image:url(img/hero-sm.webp);width:40%;aspect-ratio:4/5;left:58%;top:40%;--ry:-18deg;--rz:6deg"></div>
+        <div class="card key" style="background-image:url(img/scalp-macro.webp);width:62%;aspect-ratio:1;left:6%;top:6%;--ry:8deg"></div>
+        <div class="chip3d" style="left:52%;top:8%"><span class="dot"><svg><use href="#i-leaf"/></svg></span><span><b>6+</b><small>conditions assessed</small></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 03 SCALP ANALYSIS -->
+<section class="page" id="p3">
+  <div class="wrap grid">
+    <div class="copy">
+      <span class="eyebrow in"><i></i>Your first visit</span>
+      <h2 class="in d1">A scalp analysis that <em>finds the cause</em></h2>
+      <p class="lead in d2">Every plan starts with evidence, not guesswork. Your first appointment takes about an hour.</p>
+      <ol class="steps in d3">
+        <li><div><b>Your story</b><span>Health, diet, stress, medication and family history.</span></div></li>
+        <li><div><b>Digital trichoscopy</b><span>High-magnification images of your scalp and follicles.</span></div></li>
+        <li><div><b>Density &amp; hair checks</b><span>Measurements we track at every review.</span></div></li>
+        <li><div><b>Your written plan</b><span>Clear next steps, and a GP or dermatologist referral if needed.</span></div></li>
+      </ol>
+    </div>
+    <div class="scene" data-tilt>
+      <div class="stack">
+        <div class="ring3d" style="width:80%;aspect-ratio:1;left:12%;top:8%"></div>
+        <div class="card carry" style="background-image:url(img/scalp-macro-sm.webp);width:38%;aspect-ratio:1;left:0;top:50%;--ry:18deg;--rz:-6deg"></div>
+        <div class="card key" style="background-image:url(img/scalp-analysis.webp);width:76%;aspect-ratio:3/2;left:22%;top:14%;--ry:-8deg"></div>
+        <div class="chip3d" style="left:46%;top:70%"><span class="dot"><svg><use href="#i-scan"/></svg></span><span><b>Same day</b><small>written report</small></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 04 TREATMENTS -->
+<section class="page flip" id="p4">
+  <div class="wrap grid">
+    <div class="copy">
+      <span class="eyebrow in"><i></i>Treatments</span>
+      <h2 class="in d1">Gentle care, <em>real progress</em></h2>
+      <div class="tlist in d2">
+        <div class="tl"><div><b>Initial consultation &amp; analysis</b><span>60 minutes, with written plan</span></div><em>from &pound;150</em></div>
+        <div class="tl"><div><b>Therapeutic scalp treatment</b><span>Cleansing, exfoliation and serum therapy</span></div><em>from &pound;95</em></div>
+        <div class="tl"><div><b>Low-level light therapy</b><span>A course of in-clinic sessions</span></div><em>from &pound;65</em></div>
+        <div class="tl"><div><b>Personal home regimen</b><span>Topicals and routine matched to your scalp</span></div><em>from &pound;45</em></div>
+        <div class="tl"><div><b>Progress review</b><span>Photos and density checks every 8 to 12 weeks</span></div><em>from &pound;75</em></div>
+      </div>
+      <p class="note in d3">Sample prices for this demo. We never promise regrowth, and we refer you on when a medical cause needs a doctor.</p>
+    </div>
+    <div class="scene" data-tilt>
+      <div class="stack">
+        <div class="blob" style="width:70%;height:70%;left:20%;top:10%;background:radial-gradient(circle,rgba(233,201,184,.85),transparent 70%)"></div>
+        <div class="card carry" style="background-image:url(img/scalp-analysis-sm.webp);width:46%;aspect-ratio:3/2;left:52%;top:60%;--ry:-18deg;--rz:5deg"></div>
+        <div class="card key" style="background-image:url(img/treatment.webp);width:52%;aspect-ratio:4/5;left:10%;top:2%;--ry:9deg"></div>
+        <div class="card" style="background-image:url(img/products-sm.webp);width:30%;aspect-ratio:1;left:62%;top:10%;transform:translateZ(110px) rotateY(-14deg) rotateZ(3deg)"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 05 TRICHOLOGIST -->
+<section class="page" id="p5">
+  <div class="wrap grid">
+    <div class="copy">
+      <span class="eyebrow in"><i></i>Your trichologist</span>
+      <h2 class="in d1">Mei Tanaka, <em>consultant trichologist</em></h2>
+      <p class="quote in d2">"Most hair loss can be understood, and much of it can be helped. My job is to find out which kind you have, then be honest about what will work."</p>
+      <p class="in d2">Mei has focused on hair and scalp health for over 15 years. She sees every new client personally and works closely with London GPs and dermatologists.</p>
+      <div class="creds in d3">
+        <div><b>15+</b><small>years in trichology</small></div>
+        <div><b>6,000+</b><small>consultations</small></div>
+        <div><b>1:1</b><small>care, same trichologist</small></div>
+      </div>
+      <p class="note in d4">Sample profile for this fictional demo clinic.</p>
+    </div>
+    <div class="scene" data-tilt>
+      <div class="stack">
+        <div class="ring3d" style="width:78%;aspect-ratio:1;left:12%;top:8%"></div>
+        <div class="card carry" style="background-image:url(img/treatment-sm.webp);width:36%;aspect-ratio:4/5;left:2%;top:46%;--ry:18deg;--rz:-6deg"></div>
+        <div class="card key" style="background-image:url(img/trichologist.webp);width:54%;aspect-ratio:4/5;left:34%;top:2%;--ry:-8deg"></div>
+        <div class="chip3d" style="left:14%;top:12%"><span class="dot"><svg><use href="#i-check"/></svg></span><span><b>Since 2010</b><small>in clinical practice</small></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 06 CLINIC -->
+<section class="page flip" id="p6">
+  <div class="wrap grid">
+    <div class="copy">
+      <span class="eyebrow in"><i></i>The clinic</span>
+      <h2 class="in d1">A calm space <em>in Marylebone</em></h2>
+      <p class="lead in d2">A quiet Georgian townhouse, private consultation rooms and no rushed appointments.</p>
+      <div class="info in d3">
+        <div><small>Address</small><p>Marylebone, London W1<br>(fictional demo address)</p></div>
+        <div><small>Nearest stations</small><p>Baker Street &middot; Bond Street<br>Regent's Park</p></div>
+        <div><small>Opening hours</small><p>Mon to Fri, 9am to 7pm<br>Saturday, 10am to 4pm</p></div>
+        <div><small>Call or WhatsApp</small><p><a href="tel:+442079460321" data-call>020 7946 0321</a><br>Same-week appointments</p></div>
+      </div>
+    </div>
+    <div class="scene" data-tilt>
+      <div class="stack">
+        <div class="blob" style="width:70%;height:70%;left:16%;top:18%;background:radial-gradient(circle,rgba(223,229,218,.95),transparent 70%)"></div>
+        <div class="card carry" style="background-image:url(img/trichologist-sm.webp);width:34%;aspect-ratio:4/5;left:64%;top:44%;--ry:-18deg;--rz:6deg"></div>
+        <div class="card key" style="background-image:url(img/clinic.webp);width:82%;aspect-ratio:16/10;left:2%;top:12%;--ry:8deg"></div>
+        <div class="chip3d" style="left:8%;top:72%"><span class="dot"><svg><use href="#i-leaf"/></svg></span><span><b>Private</b><small>consultation rooms</small></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 07 REVIEWS + FAQ -->
+<section class="page" id="p7">
+  <div class="wrap grid">
+    <div class="copy">
+      <span class="eyebrow in"><i></i>Reviews &amp; questions</span>
+      <h2 class="in d1">Clients feel <em>heard here</em></h2>
+      <div class="revs in d2">
+        <div class="rev"><span class="st">&#9733;&#9733;&#9733;&#9733;&#9733;</span><p>"For the first time someone explained why my hair was shedding. Six months on, my parting looks fuller."</p><small>Sophie R., Marylebone</small></div>
+        <div class="rev"><span class="st">&#9733;&#9733;&#9733;&#9733;&#9733;</span><p>"No hard sell, just a clear plan and honest advice about what would and wouldn't help."</p><small>James T., Fitzrovia</small></div>
+        <div class="rev"><span class="st">&#9733;&#9733;&#9733;&#9733;&#9733;</span><p>"My itchy scalp had bothered me for years. Sorted in two visits."</p><small>Priya K., St John's Wood</small></div>
+      </div>
+      <p class="sample in d2">Sample reviews for this fictional demo clinic.</p>
+      <div class="faq in d3">
+        <details><summary>Do I need a GP referral?</summary><p>No. You can book directly. If we find signs of a medical cause, we write to your GP or recommend a dermatologist.</p></details>
+        <details><summary>What happens at the first appointment?</summary><p>A 60-minute consultation: your history, a digital scalp analysis, hair density checks and a written plan you take home.</p></details>
+        <details><summary>How soon will I see results?</summary><p>Hair grows slowly, so most people judge progress at 3 to 6 months. We track it with photos at every review.</p></details>
+        <details><summary>Is a trichologist the same as a dermatologist?</summary><p>No. Trichologists specialise in hair and scalp. Dermatologists are medical doctors who treat all skin conditions. We work alongside them when needed.</p></details>
+      </div>
+    </div>
+    <div class="scene" data-tilt>
+      <div class="stack">
+        <div class="ring3d" style="width:80%;aspect-ratio:1;left:10%;top:8%"></div>
+        <div class="card carry" style="background-image:url(img/clinic-sm.webp);width:50%;aspect-ratio:16/10;left:0;top:62%;--ry:18deg;--rz:-5deg"></div>
+        <div class="card key" style="background-image:url(img/consultation.webp);width:76%;aspect-ratio:3/2;left:22%;top:12%;--ry:-8deg"></div>
+        <div class="chip3d" style="left:54%;top:70%"><span class="dot"><svg><use href="#i-check"/></svg></span><span><b>4.9 / 5</b><small>from 300+ reviews (sample)</small></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 08 BOOK -->
+<section class="page flip" id="p8">
+  <div class="wrap grid">
+    <div class="copy">
+      <span class="eyebrow in"><i></i>Book your consultation</span>
+      <h2 class="in d1">Start with <em>a clear answer</em></h2>
+      <form class="book in d2" id="book" novalidate aria-live="polite">
+        <div id="fwrap">
+          <div class="fld"><label>Main concern</label><div class="chips" id="formChips"><button type="button" class="on" data-c="Thinning hair">Thinning</button><button type="button" data-c="Excessive shedding">Shedding</button><button type="button" data-c="Receding hairline">Receding</button><button type="button" data-c="Patchy hair loss">Patches</button><button type="button" data-c="Itchy or flaky scalp">Scalp</button></div></div>
+          <div class="err" id="err">Please add your name and a valid phone number or email.</div>
+          <div class="row2">
+            <div class="fld"><label for="bn">Name</label><input id="bn" autocomplete="name"></div>
+            <div class="fld"><label for="bp">Phone</label><input id="bp" type="tel" inputmode="tel" autocomplete="tel" placeholder="07700 900123"></div>
+          </div>
+          <div class="fld"><label for="be">Email</label><input id="be" type="email" autocomplete="email"></div>
+          <button class="btn btn-clay" type="submit" style="width:100%">Request my consultation <svg><use href="#i-arrow"/></svg></button>
+          <p class="fine">We'll call within one working day to confirm a time. No obligation.</p>
+        </div>
+      </form>
+      <footer><span>Halden Hair &amp; Scalp Clinic is a fictional demo. Built by <a href="https://popyakterseo.github.io/">Popy Akter</a>.</span><span>Images AI-generated</span></footer>
+    </div>
+    <div class="scene" data-tilt>
+      <div class="stack">
+        <div class="blob" style="width:70%;height:70%;left:18%;top:12%;background:radial-gradient(circle,rgba(233,201,184,.9),transparent 70%)"></div>
+        <div class="card carry" style="background-image:url(img/consultation-sm.webp);width:48%;aspect-ratio:3/2;left:50%;top:62%;--ry:-18deg;--rz:5deg"></div>
+        <div class="card key" style="background-image:url(img/hair-strands.webp);width:84%;aspect-ratio:16/10;left:4%;top:14%;--ry:8deg"></div>
+        <div class="chip3d" style="left:10%;top:4%"><span class="dot"><svg><use href="#i-cal"/></svg></span><span><b>This week</b><small>appointments available</small></span></div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<script>
+{
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const $ = id => document.getElementById(id);
+  window.dataLayer = window.dataLayer || [];
+  const dl = o => window.dataLayer.push(o);
+  const root = document.documentElement, mainEl = document.querySelector("main");
+  const pages = [...document.querySelectorAll(".page")];
+  const pager = document.querySelectorAll("#pager a"), navl = document.querySelectorAll("nav.main a");
+  let fp = false, idx = 0, curY = 0, lastNav = 0, lastWheel = 0, flying = false;
+  const DUR = reduce ? 0 : 1050;
+
+  function activate(i){
+    const pg = pages[i]; pg.classList.add("active");
+    pager.forEach(a => a.classList.toggle("on", a.dataset.p === pg.id));
+    navl.forEach(a => a.classList.toggle("on", a.getAttribute("href") === "#" + pg.id));
+    $("pnum").innerHTML = "<b>" + String(i + 1).padStart(2, "0") + "</b> / 08";
+    $("bar").style.width = ((i + 1) / pages.length * 100) + "%";
+  }
+
+  /* --- 3D fly: previous page image travels into the next page --- */
+  function rect(el){ const r = el.getBoundingClientRect(); return {l:r.left, t:r.top, w:r.width, h:r.height}; }
+  function fly(from, to, deltaY){
+    if (reduce || Math.abs(to - from) !== 1) return;
+    const fwd = to > from;
+    const src = fwd ? pages[from].querySelector(".key") : pages[from].querySelector(".carry");
+    const dst = fwd ? pages[to].querySelector(".carry") : pages[to].querySelector(".key");
+    if (!src || !dst) return;
+    const a = rect(src), b0 = rect(dst), b = {l:b0.l, t:b0.t + deltaY, w:b0.w, h:b0.h};
+    const img = getComputedStyle(src).backgroundImage;
+    const c = document.createElement("div"); c.className = "clone"; c.style.backgroundImage = img;
+    $("fly").appendChild(c);
+    src.classList.add("hide"); dst.classList.add("hide");
+    const ryEnd = getComputedStyle(dst).getPropertyValue("--ry").trim() || "0deg";
+    const rzEnd = getComputedStyle(dst).getPropertyValue("--rz").trim() || "0deg";
+    const mid = {l:(a.l + b.l)/2 + (fwd ? -40 : 40), t:(a.t + b.t)/2, w:(a.w + b.w)/2 * 1.08, h:(a.h + b.h)/2 * 1.08};
+    const px = v => v + "px";
+    const anim = c.animate([
+      {left:px(a.l), top:px(a.t), width:px(a.w), height:px(a.h), transform:"rotateY(0deg) rotateX(0deg) translateZ(0px)", opacity:1},
+      {offset:.5, left:px(mid.l), top:px(mid.t), width:px(mid.w), height:px(mid.h), transform:"rotateY(" + (fwd ? -32 : 32) + "deg) rotateX(10deg) translateZ(140px)", opacity:1},
+      {left:px(b.l), top:px(b.t), width:px(b.w), height:px(b.h), transform:"rotateY(" + ryEnd + ") rotateZ(" + rzEnd + ")", opacity:1}
+    ], {duration:DUR, easing:"cubic-bezier(.77,0,.18,1)", fill:"forwards"});
+    const end = () => { dst.classList.remove("hide"); src.classList.remove("hide"); c.remove(); };
+    anim.onfinish = end; anim.oncancel = end;
+  }
+
+  /* --- full-page engine (desktop wheel/keys, mobile touch) --- */
+  function setPH(){ root.style.setProperty("--ph", innerHeight + "px"); }
+  function place(anim){ curY = -idx * innerHeight; mainEl.style.transition = anim ? "" : "none"; mainEl.style.transform = "translate3d(0," + curY + "px,0)"; if (!anim){ void mainEl.offsetHeight; mainEl.style.transition = ""; } }
+  function go(i){
+    i = Math.max(0, Math.min(pages.length - 1, i));
+    if (i === idx){ place(true); return; }
+    const from = idx, targetY = -i * innerHeight, delta = targetY - curY;
+    fly(from, i, delta);
+    idx = i; lastNav = Date.now(); place(true); activate(i);
+    try { history.replaceState(null, "", "#" + pages[i].id); } catch(e){}
+    dl({event:"section_view", section:pages[i].id});
+  }
+  function fitsRaw(){ return pages.every(p => { const cs = getComputedStyle(p), pb = parseFloat(cs.paddingBottom), av = p.clientHeight - parseFloat(cs.paddingTop) - pb; return p.querySelector(".wrap").scrollHeight <= av + Math.max(4, pb - 6); }); }
+  function fits(){ root.classList.add("measuring"); const ok = fitsRaw(); root.classList.remove("measuring"); return ok; }
+  function wantFp(){ return !reduce && matchMedia("(min-height:480px)").matches; }
+  function enableFp(){
+    setPH(); root.classList.add("fp");
+    if (!fits()){ root.classList.remove("fp"); return; }
+    fp = true;
+    const s = pages.findIndex(p => "#" + p.id === location.hash);
+    idx = s > 0 ? s : 0; place(false); activate(idx);
+  }
+  function disableFp(){ fp = false; root.classList.remove("fp"); root.style.removeProperty("--ph"); mainEl.style.transform = ""; }
+
+  addEventListener("wheel", e => {
+    if (!fp) return;
+    e.preventDefault();
+    const now = Date.now();
+    if (now - lastNav < DUR + 100){ lastWheel = now; return; }
+    if (now - lastWheel < 140 && now - lastNav < 2600){ lastWheel = now; return; }
+    lastWheel = now;
+    if (Math.abs(e.deltaY) < 8) return;
+    go(idx + (e.deltaY > 0 ? 1 : -1));
+  }, {passive:false});
+  addEventListener("keydown", e => {
+    if (!fp) return;
+    const tg = e.target.tagName;
+    if (tg === "INPUT" || tg === "TEXTAREA") return;
+    if (Date.now() - lastNav < DUR - 250){ if (/Arrow|Page|Home|End| /.test(e.key)) e.preventDefault(); return; }
+    const k = e.key;
+    if (k === "ArrowDown" || k === "PageDown" || (k === " " && !e.shiftKey)){ e.preventDefault(); go(idx + 1); }
+    else if (k === "ArrowUp" || k === "PageUp" || (k === " " && e.shiftKey)){ e.preventDefault(); go(idx - 1); }
+    else if (k === "Home"){ e.preventDefault(); go(0); }
+    else if (k === "End"){ e.preventDefault(); go(pages.length - 1); }
+  });
+  let tx0 = 0, ty0 = 0, tt0 = 0, dragY = 0, dragging = false, axis = null, raf = 0;
+  const applyDrag = () => { raf = 0; const edge = (idx === 0 && dragY > 0) || (idx === pages.length - 1 && dragY < 0); curY = -idx * innerHeight + dragY * (edge ? .25 : .9); mainEl.style.transform = "translate3d(0," + curY + "px,0)"; };
+  addEventListener("touchstart", e => { if (!fp || e.touches.length > 1) return; const tg = e.target.tagName; if (tg === "INPUT" || tg === "TEXTAREA") return; tx0 = e.touches[0].clientX; ty0 = e.touches[0].clientY; tt0 = Date.now(); dragY = 0; axis = null; dragging = true; }, {passive:true});
+  addEventListener("touchmove", e => {
+    if (!fp || !dragging) return;
+    const dx = e.touches[0].clientX - tx0, dy = e.touches[0].clientY - ty0;
+    if (!axis){ if (Math.abs(dx) < 8 && Math.abs(dy) < 8) return; axis = Math.abs(dy) > Math.abs(dx) ? "y" : "x"; if (axis === "y") mainEl.style.transition = "none"; }
+    if (axis !== "y") return;
+    if (e.cancelable) e.preventDefault();
+    dragY = dy; if (!raf) raf = requestAnimationFrame(applyDrag);
+  }, {passive:false});
+  addEventListener("touchend", () => {
+    if (!fp || !dragging) return; dragging = false;
+    if (axis !== "y") return;
+    if (raf){ cancelAnimationFrame(raf); raf = 0; applyDrag(); }
+    mainEl.style.transition = "";
+    const v = Math.abs(dragY) / Math.max(1, Date.now() - tt0);
+    if (Math.abs(dragY) > innerHeight * .14 || (v > .35 && Math.abs(dragY) > 30)) go(idx + (dragY < 0 ? 1 : -1));
+    else place(true);
+  }, {passive:true});
+  addEventListener("touchcancel", () => { if (fp && dragging){ dragging = false; mainEl.style.transition = ""; place(true); } }, {passive:true});
+  document.querySelectorAll('a[href^="#p"]').forEach(a => a.addEventListener("click", e => {
+    if (!fp) return; const i = pages.findIndex(p => "#" + p.id === a.getAttribute("href"));
+    if (i > -1){ e.preventDefault(); go(i); }
+  }));
+  document.addEventListener("focusin", e => { if (!fp) return; const pg = e.target.closest && e.target.closest(".page"), i = pages.indexOf(pg); if (i > -1 && i !== idx){ pages.forEach(p => p.scrollTop = 0); go(i); } });
+  let rz, lastW = innerWidth;
+  addEventListener("resize", () => { clearTimeout(rz); rz = setTimeout(() => {
+    const ae = document.activeElement; if (ae && /INPUT|TEXTAREA/.test(ae.tagName) && innerWidth === lastW) return;
+    lastW = innerWidth;
+    if (wantFp()){ if (!fp) enableFp(); else { setPH(); if (!fits()) disableFp(); else place(false); } } else if (fp) disableFp();
+  }, 150); });
+  const io = new IntersectionObserver(es => { if (fp) return; es.forEach(e => { if (e.isIntersecting && e.intersectionRatio > .45) activate(pages.indexOf(e.target)); }); }, {threshold:[0,.46,.7]});
+  pages.forEach(p => io.observe(p));
+
+  /* --- mouse tilt on the active scene (desktop) --- */
+  if (!reduce && matchMedia("(pointer:fine)").matches){
+    let tr = 0;
+    addEventListener("mousemove", e => {
+      if (tr) return;
+      tr = requestAnimationFrame(() => {
+        tr = 0;
+        const st = pages[idx].querySelector(".stack"); if (!st) return;
+        const x = e.clientX / innerWidth - .5, y = e.clientY / innerHeight - .5;
+        st.style.setProperty("--ty", (x * 12).toFixed(2) + "deg"); st.style.setProperty("--tx", (-y * 8).toFixed(2) + "deg");
+      });
+    }, {passive:true});
+  }
+
+  /* --- concern selection flows into booking --- */
+  let concern = "Thinning hair";
+  function pick(c){
+    concern = c;
+    document.querySelectorAll("#formChips button").forEach(b => b.classList.toggle("on", b.dataset.c === c));
+    if (![...document.querySelectorAll("#formChips button")].some(b => b.dataset.c === c)){
+      const b = document.createElement("button"); b.type = "button"; b.dataset.c = c; b.textContent = c; b.className = "on"; $("formChips").appendChild(b);
+    }
+  }
+  document.querySelectorAll("#heroChips button, #concerns .cc").forEach(b => b.addEventListener("click", () => {
+    pick(b.dataset.c); dl({event:"concern_select", concern:b.dataset.c});
+    if (fp) go(pages.length - 1); else $("p8").scrollIntoView({behavior:"smooth"});
+  }));
+  $("formChips").addEventListener("click", e => { const b = e.target.closest("button"); if (b) pick(b.dataset.c); });
+
+  $("book").addEventListener("submit", e => {
+    e.preventDefault();
+    const n = $("bn"), p = $("bp"), m = $("be");
+    const digits = p.value.replace(/\D/g, "");
+    const okN = n.value.trim().length > 1, okP = digits.length >= 10 && digits.length <= 13, okE = /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(m.value.trim());
+    const ok = okN && (okP || okE);
+    n.classList.toggle("bad", !okN); p.classList.toggle("bad", !okN ? false : !(okP || okE)); m.classList.toggle("bad", !okN ? false : !(okP || okE));
+    $("err").style.display = ok ? "none" : "block";
+    if (!ok) return;
+    dl({event:"generate_lead", form:"consultation", concern:concern});
+    $("fwrap").innerHTML = '<div class="done"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10" opacity=".25"/><path d="M7 12.5l3.5 3.5L17 9"/></svg><h3>Thank you, ' + n.value.trim().split(" ")[0].replace(/[<>&"]/g, "") + '</h3><p style="margin-top:6px">Your request for <b>' + concern.toLowerCase() + '</b> is in. We\'ll call within one working day. This is a demo form, so nothing was sent.</p></div>';
+  });
+  document.querySelectorAll("[data-call]").forEach(a => a.addEventListener("click", () => dl({event:"click_to_call"})));
+
+  /* --- start --- */
+  if (wantFp()) enableFp(); else activate(0);
+  const recheck = () => { if (!fp && wantFp()) enableFp(); else if (fp && !fits()) disableFp(); };
+  try { document.fonts.ready.then(recheck); } catch(e){}
+  addEventListener("load", recheck);
+  if (matchMedia("(pointer:coarse)").matches) $("hintTxt").textContent = "Swipe up";
+}
+</script>
+</body>
+</html>

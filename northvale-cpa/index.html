@@ -1,0 +1,1026 @@
+<!DOCTYPE html>
+<html lang="en-CA">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Northvale Partners CPA | Toronto Accountants, Tax Calculator &amp; Tax Planning</title>
+<meta name="description" content="Toronto CPA firm for personal tax, small business and corporate tax planning. Estimate your 2026 tax, see if incorporating saves you money, and book a consultation.">
+<link rel="canonical" href="https://ai-website-builds.vercel.app/northvale-cpa/">
+<meta name="theme-color" content="#0b1d36">
+<meta property="og:title" content="Northvale Partners CPA | Toronto Accountants">
+<meta property="og:description" content="Tax calculator, incorporation savings and year-by-year planning from a Toronto CPA firm.">
+<meta property="og:image" content="https://ai-website-builds.vercel.app/northvale-cpa/img/hero.webp">
+<link rel="preload" as="image" href="img/hero.webp" fetchpriority="high">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":"AccountingService","@id":"#firm","name":"Northvale Partners CPA","url":"https://ai-website-builds.vercel.app/northvale-cpa/","image":"https://ai-website-builds.vercel.app/northvale-cpa/img/hero.webp","telephone":"+1-416-555-0142","priceRange":"$$$","address":{"@type":"PostalAddress","addressLocality":"Toronto","addressRegion":"ON","addressCountry":"CA"},"areaServed":["Toronto","Greater Toronto Area","Ontario"],"founder":{"@type":"Person","name":"Priya Raman","jobTitle":"Managing Partner, CPA, CA"},
+"hasOfferCatalog":{"@type":"OfferCatalog","name":"Accounting services","itemListElement":[
+{"@type":"Offer","itemOffered":{"@type":"Service","name":"Personal tax return"},"price":"249","priceCurrency":"CAD"},
+{"@type":"Offer","itemOffered":{"@type":"Service","name":"Small business bookkeeping and tax"},"price":"450","priceCurrency":"CAD"},
+{"@type":"Offer","itemOffered":{"@type":"Service","name":"Corporate year-end and T2"},"price":"2400","priceCurrency":"CAD"},
+{"@type":"Offer","itemOffered":{"@type":"Service","name":"CRA audit support"},"price":"195","priceCurrency":"CAD"}]}},
+{"@type":"FAQPage","mainEntity":[
+{"@type":"Question","name":"When is the 2026 personal tax deadline in Canada?","acceptedAnswer":{"@type":"Answer","text":"Most individuals must file their 2026 return and pay any balance owing by April 30, 2027. Self-employed people have until June 15, 2027 to file, but any balance is still due April 30."}},
+{"@type":"Question","name":"Does incorporating my business save tax in Ontario?","acceptedAnswer":{"@type":"Answer","text":"Active business income kept inside a Canadian-controlled private corporation is taxed at a combined small business rate of about 12.2% in Ontario, so profit you do not need personally can be taxed much lower until you withdraw it. Whether it pays depends on your profit, how much you draw and your plans."}}]}
+]}
+</script>
+<style>
+:root{
+  --navy:#0b1d36; --navy2:#12294a; --navy3:#1b3760; --ink:#0b1d36; --g1:#f4f6f9; --g2:#e3e7ee; --g3:#a7b0bf; --g4:#5b6678;
+  --mint:#2ec48d; --mint-d:#1f9e70; --mint-l:#d8f5ea; --gold:#c9a45c; --white:#fff;
+  --serif:"Fraunces",Georgia,serif; --sans:"Inter",system-ui,-apple-system,"Segoe UI",sans-serif; --mono:"JetBrains Mono",ui-monospace,Menlo,monospace;
+  --hdr:76px; --ease:cubic-bezier(.77,0,.18,1);
+}
+*{box-sizing:border-box;margin:0;padding:0;min-width:0}
+html{background:var(--white);overflow-x:hidden}
+body{font-family:var(--sans);color:var(--ink);background:var(--white);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+button,input,select{font:inherit;color:inherit}
+h1,h2,h3{font-family:var(--serif);font-weight:500;letter-spacing:-.02em;line-height:1.05}
+h1{font-size:clamp(2.7rem,5.2vw,5rem)}
+h2{font-size:clamp(2rem,3.6vw,3.3rem)}
+h3{font-size:1.3rem}
+h1 em,h2 em{font-style:italic;font-weight:400;color:var(--mint-d)}
+.dark h1 em,.dark h2 em{color:var(--mint)}
+p{color:var(--g4)}
+.dark p{color:rgba(255,255,255,.72)}
+.mono{font-family:var(--mono)}
+.wrap{max-width:1280px;margin:0 auto;padding:0 36px;width:100%;position:relative;z-index:2}
+.label{display:inline-flex;align-items:center;gap:10px;font-family:var(--mono);font-size:.72rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--mint-d)}
+.label::before{content:"";width:8px;height:8px;background:var(--mint);border-radius:2px;transform:rotate(45deg)}
+.dark .label{color:var(--mint)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:15px 26px;border-radius:999px;font-weight:600;font-size:.92rem;text-decoration:none;border:0;cursor:pointer;transition:background .25s,color .25s,transform .25s,box-shadow .25s;white-space:nowrap}
+.btn svg{width:16px;height:16px;flex:none;transition:transform .25s}
+.btn:hover svg{transform:translateX(4px)}
+.btn-mint{background:var(--mint);color:var(--navy);box-shadow:0 12px 30px -12px rgba(46,196,141,.7)}
+.btn-mint:hover{background:#45d6a0;transform:translateY(-2px)}
+.btn-navy{background:var(--navy);color:#fff}
+.btn-navy:hover{background:var(--navy3)}
+.btn-ghost{border:1px solid rgba(255,255,255,.35);color:#fff;background:transparent}
+.btn-ghost:hover{border-color:var(--mint);color:var(--mint)}
+.btn-sm{padding:10px 18px;font-size:.84rem}
+
+/* header */
+header{position:fixed;top:0;left:0;right:0;z-index:60;height:var(--hdr);color:#fff;transition:background .4s,color .4s,border-color .4s;border-bottom:1px solid transparent}
+header.light{background:rgba(255,255,255,.95);color:var(--ink);border-color:var(--g2)}
+header .wrap{height:100%;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none}
+.logo .mk{width:38px;height:38px;border-radius:10px;background:var(--mint);color:var(--navy);display:grid;place-items:center;font-family:var(--mono);font-weight:600;font-size:.9rem}
+.logo b{font-family:var(--serif);font-weight:500;font-size:1.25rem;display:block;line-height:1}
+.logo small{display:block;font-family:var(--mono);font-size:.6rem;letter-spacing:.18em;text-transform:uppercase;opacity:.65;margin-top:4px}
+nav.main{display:flex;gap:24px}
+nav.main a{text-decoration:none;font-size:.86rem;font-weight:500;opacity:.85;position:relative}
+nav.main a::after{content:"";position:absolute;left:0;bottom:-6px;height:2px;width:0;background:var(--mint);transition:width .3s}
+nav.main a:hover::after,nav.main a.on::after{width:100%}
+.hcta{display:flex;align-items:center;gap:16px}
+.hcta .tel{text-decoration:none;font-family:var(--mono);font-size:.84rem}
+
+/* full-page engine */
+main{position:relative}
+.page{position:relative;min-height:100vh;display:flex;align-items:center;padding:calc(var(--hdr) + 30px) 0 50px;overflow:hidden;background:var(--white)}
+.page.dark{background:var(--navy);color:#fff}
+.page.off{background:var(--g1)}
+html.fp,html.fp body{height:100%;overflow:hidden;overscroll-behavior:none}
+html.fp body{touch-action:pan-x;background:#050d19}
+html.fp main{position:fixed;left:0;right:0;top:0;transition:transform 1.05s var(--ease);will-change:transform}
+html.fp .page{height:var(--ph,100vh);min-height:0;padding-top:calc(var(--hdr) + 22px);padding-bottom:34px;transition:transform 1.05s var(--ease);backface-visibility:hidden;will-change:transform}
+html.fp .page::after{content:"";position:absolute;inset:0;background:#050d19;opacity:0;pointer-events:none;z-index:20;transition:opacity 1.05s var(--ease)}
+html.fp .page.past{transform:perspective(1600px) translateZ(-140px) rotateX(10deg);transform-origin:50% 100%}
+html.fp .page.future{transform:perspective(1600px) translateZ(-140px) rotateX(-10deg);transform-origin:50% 0}
+html.fp .page.past::after,html.fp .page.future::after{opacity:.5}
+.measuring .in,.measuring .page{transform:none!important;transition:none!important}
+
+/* entrance */
+.in{opacity:0;transform:translate3d(0,26px,0);transition:opacity .85s cubic-bezier(.2,.7,.2,1),transform .85s cubic-bezier(.2,.7,.2,1)}
+.active .in{opacity:1;transform:none}
+.active .in.d1{transition-delay:.08s}.active .in.d2{transition-delay:.16s}.active .in.d3{transition-delay:.24s}.active .in.d4{transition-delay:.32s}
+.fp .active .in{transition-delay:.55s}.fp .active .in.d1{transition-delay:.63s}.fp .active .in.d2{transition-delay:.71s}.fp .active .in.d3{transition-delay:.79s}.fp .active .in.d4{transition-delay:.87s}
+.in3d{opacity:0;transform:perspective(1300px) rotateY(-26deg) rotateX(10deg) translateZ(-180px);transition:opacity 1s cubic-bezier(.2,.7,.2,1),transform 1.25s cubic-bezier(.2,.7,.2,1)}
+.in3d.r{transform:perspective(1300px) rotateY(26deg) rotateX(10deg) translateZ(-180px)}
+.active .in3d{opacity:1;transform:perspective(1300px) rotateY(var(--ry,0deg)) rotateX(var(--rx,0deg))}
+.fp .active .in3d{transition-delay:.4s}
+
+/* key numbers that collect the flying digits */
+.key{font-family:var(--mono);font-weight:600;letter-spacing:-.03em;display:inline-block;transition:transform .5s cubic-bezier(.2,1.6,.4,1),text-shadow .5s}
+.key.hit{transform:scale(1.08);text-shadow:0 0 28px rgba(46,196,141,.55)}
+
+/* flying glyph layer */
+#fly{position:fixed;inset:0;z-index:55;pointer-events:none;perspective:900px;overflow:hidden}
+#fly span{position:absolute;left:0;top:0;font-family:var(--mono);font-weight:600;line-height:1;will-change:transform,opacity}
+/* ambient glyphs */
+.amb{position:absolute;inset:0;z-index:1;pointer-events:none;perspective:800px}
+.amb span{position:absolute;font-family:var(--mono);font-weight:500;color:var(--mint-d);opacity:.13;animation:drift var(--d,14s) ease-in-out infinite alternate;will-change:transform}
+.dark .amb span{color:var(--mint);opacity:.16}
+@keyframes drift{from{transform:translate3d(0,0,var(--z,0px)) rotate(var(--r0,-8deg))}to{transform:translate3d(var(--dx,20px),var(--dy,-30px),var(--z,0px)) rotate(var(--r1,8deg))}}
+
+.ph{position:absolute;background:var(--g2) center/cover no-repeat;border-radius:16px;box-shadow:0 50px 90px -40px rgba(5,13,25,.55)}
+.scene{position:relative}
+.stack{position:relative;width:100%;height:100%;transform:rotateY(var(--ty,0deg)) rotateX(var(--tx,0deg));transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.chip{position:absolute;z-index:5;background:#fff;color:var(--ink);border-radius:14px;padding:12px 16px;box-shadow:0 26px 50px -24px rgba(5,13,25,.5);display:flex;flex-direction:column;gap:2px;animation:bob 7s ease-in-out infinite}
+.chip small{font-family:var(--mono);font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:var(--g4)}
+.chip b{font-family:var(--mono);font-size:1.4rem;line-height:1.1}
+.chip b i{font-style:normal;color:var(--mint-d)}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-8px)}}
+
+/* 01 HERO */
+.hero .bg{position:absolute;inset:0;background:url(img/hero.webp) 70% center/cover;transform:scale(1.07);transition:transform 1.6s cubic-bezier(.2,.7,.2,1)}
+.hero.active .bg{transform:scale(1)}
+.hero .shade{position:absolute;inset:0;z-index:1;background:linear-gradient(90deg,rgba(11,29,54,.96) 0%,rgba(11,29,54,.86) 36%,rgba(11,29,54,.35) 66%,rgba(11,29,54,.15) 100%),linear-gradient(0deg,rgba(11,29,54,.6),transparent 40%)}
+.hero .wrap{display:grid;grid-template-columns:1.15fr .85fr;gap:40px;align-items:center}
+.hero h1{margin:20px 0 20px;color:#fff}
+.hero .lead{font-size:1.1rem;max-width:520px}
+.hero .acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+.ticker{display:flex;gap:26px;margin-top:34px;font-family:var(--mono);font-size:.8rem;color:rgba(255,255,255,.6)}
+.ticker b{display:block;color:#fff;font-size:1.25rem;font-weight:600}
+.ticker b i{font-style:normal;color:var(--mint)}
+.glass{background:rgba(11,29,54,.82);border:1px solid rgba(255,255,255,.14);border-radius:22px;padding:26px 28px;color:#fff;box-shadow:0 40px 80px -30px rgba(0,0,0,.7)}
+.hstat{justify-self:end;width:min(400px,100%);perspective:1200px}
+.hstat .glass{transform:rotateY(-12deg) rotateX(5deg);transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.hstat .glass:hover{transform:none}
+.hstat small{font-family:var(--mono);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;color:var(--mint)}
+.hstat .key{font-size:3.4rem;line-height:1.1;margin:6px 0 2px}
+.hstat .sub{font-size:.88rem;color:rgba(255,255,255,.65)}
+.spark{width:100%;height:84px;margin-top:16px}
+.spark path.line{fill:none;stroke:var(--mint);stroke-width:2.5;stroke-dasharray:600;stroke-dashoffset:600;transition:stroke-dashoffset 2s cubic-bezier(.2,.7,.2,1) .6s}
+.spark path.area{fill:url(#sg);opacity:0;transition:opacity 1s 1.4s}
+.active .spark path.line{stroke-dashoffset:0}
+.active .spark path.area{opacity:1}
+.yrs{display:flex;justify-content:space-between;font-family:var(--mono);font-size:.64rem;color:rgba(255,255,255,.45);margin-top:4px}
+
+/* 02 CALCULATOR */
+.calc{display:grid;grid-template-columns:.95fr 1.05fr;gap:56px;align-items:center}
+.ctrl{margin-top:22px;display:grid;gap:18px}
+.fieldrow{display:flex;justify-content:space-between;align-items:baseline;margin-bottom:8px}
+.fieldrow label{font-size:.82rem;font-weight:600;color:var(--g4)}
+.fieldrow output{font-family:var(--mono);font-weight:600;font-size:1.05rem}
+input[type=range]{-webkit-appearance:none;appearance:none;width:100%;height:6px;border-radius:6px;background:linear-gradient(90deg,var(--mint) var(--p,50%),var(--g2) var(--p,50%));outline:none;cursor:pointer}
+input[type=range]::-webkit-slider-thumb{-webkit-appearance:none;width:24px;height:24px;border-radius:50%;background:#fff;border:6px solid var(--navy);box-shadow:0 4px 12px rgba(11,29,54,.3);cursor:grab}
+input[type=range]::-moz-range-thumb{width:14px;height:14px;border-radius:50%;background:#fff;border:6px solid var(--navy);cursor:grab}
+.seg{display:flex;background:var(--g1);border-radius:999px;padding:4px;gap:4px}
+.seg button{flex:1;border:0;background:none;padding:9px 6px;border-radius:999px;font-size:.84rem;font-weight:600;color:var(--g4);cursor:pointer;transition:all .25s}
+.seg button.on{background:var(--navy);color:#fff}
+.dark .seg{background:rgba(255,255,255,.08)}
+.dark .seg button{color:rgba(255,255,255,.7)}
+.dark .seg button.on{background:var(--mint);color:var(--navy)}
+.calcwrap{position:relative;perspective:1400px}
+.calcwrap .ph{width:46%;aspect-ratio:1;right:-4%;top:-10%;--ry:-14deg;--rx:6deg;opacity:.95}
+.res{position:relative;z-index:3;background:var(--navy);color:#fff;border-radius:24px;padding:28px 30px;box-shadow:0 50px 90px -40px rgba(5,13,25,.7);transform:rotateY(-6deg) rotateX(3deg);transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.res:hover{transform:none}
+.res>small{display:block}
+.res small{font-family:var(--mono);font-size:.66rem;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.55)}
+.res .key{font-size:3rem;line-height:1.05;margin:4px 0 0}
+.resgrid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:12px;margin-top:18px;padding-top:16px;border-top:1px solid rgba(255,255,255,.12)}
+.resgrid b{display:block;font-family:var(--mono);font-size:1.2rem;font-weight:600}
+.resgrid b.m{color:var(--mint)}
+.donutrow{display:flex;gap:22px;align-items:center;margin-top:18px}
+.donut{width:118px;height:118px;flex:none;transform:rotate(-90deg)}
+.donut circle{fill:none;stroke-width:14}
+.donut .t{stroke:rgba(255,255,255,.1)}
+.donut .a{stroke:var(--gold);transition:stroke-dasharray .6s cubic-bezier(.2,.7,.2,1)}
+.donut .b{stroke:var(--mint);transition:stroke-dasharray .6s cubic-bezier(.2,.7,.2,1),stroke-dashoffset .6s cubic-bezier(.2,.7,.2,1)}
+.brk{flex:1}
+.brk .bar{display:flex;height:12px;border-radius:6px;overflow:hidden;background:rgba(255,255,255,.08);margin:8px 0 8px}
+.brk .bar i{display:block;height:100%;transition:width .6s cubic-bezier(.2,.7,.2,1)}
+.brk .leg{display:flex;flex-wrap:wrap;gap:6px 12px;font-family:var(--mono);font-size:.66rem;color:rgba(255,255,255,.6)}
+.brk .leg span::before{content:"";display:inline-block;width:8px;height:8px;border-radius:2px;margin-right:5px;background:var(--c)}
+.save{margin-top:16px;background:rgba(46,196,141,.12);border:1px solid rgba(46,196,141,.35);border-radius:14px;padding:12px 14px;font-size:.88rem;color:rgba(255,255,255,.85)}
+.save b{font-family:var(--mono);color:var(--mint)}
+.fine{font-size:.72rem;color:var(--g3);margin-top:12px}
+.dark .fine{color:rgba(255,255,255,.4)}
+
+/* 03 YEAR CHART */
+.chartpg .bg{position:absolute;inset:0;background:url(img/chart-3d.webp) center/cover;opacity:.22}
+.chartpg .shade{position:absolute;inset:0;background:radial-gradient(ellipse at 70% 40%,transparent,rgba(11,29,54,.9) 70%)}
+.cht{display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:center}
+.bigk{font-size:clamp(3rem,5.4vw,5rem);line-height:1;margin:18px 0 6px;color:#fff}
+.bigk i{font-style:normal;color:var(--mint)}
+.bars3d{position:relative;height:min(46vh,420px);display:flex;align-items:flex-end;gap:3.2%;padding:0 2% 34px;perspective:1100px}
+.bars3d .grid{position:absolute;inset:0 0 34px;background:repeating-linear-gradient(0deg,rgba(255,255,255,.07) 0 1px,transparent 1px 25%)}
+.bars3d .col{position:relative;flex:1;height:100%;display:flex;flex-direction:column;justify-content:flex-end;align-items:center}
+.bars3d .b{position:relative;width:100%;height:0;background:linear-gradient(180deg,rgba(46,196,141,.95),rgba(46,196,141,.45));border-radius:4px 4px 0 0;transform:rotateY(-18deg) rotateX(6deg);transform-origin:bottom;transition:height 1.1s cubic-bezier(.2,.8,.2,1);box-shadow:14px 0 0 -2px rgba(31,158,112,.45),0 0 40px -10px rgba(46,196,141,.6)}
+.bars3d .b::before{content:"";position:absolute;left:0;right:-12px;top:-8px;height:8px;background:rgba(216,245,234,.85);transform:skewX(-55deg);transform-origin:bottom left;border-radius:2px}
+.bars3d .col.proj .b{background:repeating-linear-gradient(135deg,rgba(201,164,92,.85) 0 8px,rgba(201,164,92,.5) 8px 16px);box-shadow:14px 0 0 -2px rgba(201,164,92,.35)}
+.bars3d .v{position:absolute;bottom:calc(var(--h,0%) + 14px);font-family:var(--mono);font-size:.78rem;font-weight:600;color:#fff;opacity:0;transition:opacity .5s .9s,bottom 1.1s cubic-bezier(.2,.8,.2,1)}
+.show .bars3d .v{opacity:1}
+.bars3d .y{position:absolute;bottom:-26px;font-family:var(--mono);font-size:.74rem;color:rgba(255,255,255,.55)}
+.legend{display:flex;gap:18px;font-family:var(--mono);font-size:.7rem;color:rgba(255,255,255,.6);margin-top:6px}
+.legend span::before{content:"";display:inline-block;width:10px;height:10px;border-radius:2px;margin-right:6px;vertical-align:-1px;background:var(--mint)}
+.legend span.p::before{background:var(--gold)}
+.cht .seg{max-width:440px;margin-top:20px}
+.insights{margin-top:20px;display:grid;gap:8px}
+.insights div{display:flex;gap:10px;font-size:.9rem;color:rgba(255,255,255,.75)}
+.insights b{font-family:var(--mono);color:var(--mint);min-width:64px}
+
+/* 04 INCORPORATION */
+.inc{display:grid;grid-template-columns:.95fr 1.05fr;gap:56px;align-items:center}
+.inc .scene{height:min(60vh,560px)}
+.cmp{margin-top:18px;display:grid;gap:12px}
+.cmp .row{display:grid;grid-template-columns:130px 1fr 96px;gap:12px;align-items:center;font-size:.86rem;font-weight:600}
+.cmp .track{height:30px;background:var(--g1);border-radius:8px;overflow:hidden;position:relative}
+.cmp .track i{position:absolute;left:0;top:0;bottom:0;border-radius:8px;transition:width .6s cubic-bezier(.2,.7,.2,1)}
+.cmp .sole i{background:var(--g4)}
+.cmp .corp i{background:var(--navy)}
+.cmp .row b{font-family:var(--mono);text-align:right}
+.kept{margin-top:20px;display:flex;align-items:center;gap:18px;padding:18px 20px;border-radius:18px;background:var(--mint-l)}
+.kept .key{font-size:2.4rem;color:var(--mint-d);flex:none}
+.kept p{font-size:.88rem;color:var(--ink);line-height:1.4}
+
+/* 05 PARTNER */
+.partner{display:grid;grid-template-columns:.9fr 1.1fr;gap:64px;align-items:center}
+.partner .scene{height:min(68vh,640px)}
+.pstats{display:grid;grid-template-columns:repeat(4,1fr);margin-top:24px;border-top:1px solid var(--g2)}
+.pstats div{padding:16px 14px 0 0}
+.pstats b{display:block;font-family:var(--mono);font-size:1.8rem;font-weight:600;line-height:1}
+.pstats b i{font-style:normal;color:var(--mint-d)}
+.pstats small{font-size:.76rem;color:var(--g4);line-height:1.3;display:block;margin-top:6px}
+.creds{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}
+.creds span{font-family:var(--mono);font-size:.7rem;padding:6px 10px;border:1px solid var(--g2);border-radius:999px;background:#fff;color:var(--g4)}
+.quote{font-family:var(--serif);font-style:italic;font-size:1.3rem;line-height:1.35;color:var(--ink);margin-top:18px;padding-left:16px;border-left:3px solid var(--mint)}
+.note{font-size:.72rem;color:var(--g3);margin-top:10px}
+
+/* 06 SERVICES */
+.svhead{display:flex;justify-content:space-between;align-items:flex-end;gap:30px;margin-bottom:26px}
+.svhead p{max-width:420px}
+.svgrid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;perspective:1400px}
+.sv{position:relative;border-radius:20px;background:#fff;border:1px solid var(--g2);padding:22px 22px 20px;display:flex;flex-direction:column;transition:transform .5s cubic-bezier(.2,.7,.2,1),box-shadow .5s,border-color .5s;transform:rotateY(var(--ry,0deg))}
+.sv:hover{transform:translateY(-8px) rotateY(0);box-shadow:0 40px 70px -40px rgba(11,29,54,.45);border-color:var(--mint)}
+.sv .img{height:110px;border-radius:12px;background:center/cover no-repeat;margin-bottom:16px}
+.sv .tag{font-family:var(--mono);font-size:.64rem;letter-spacing:.12em;text-transform:uppercase;color:var(--mint-d)}
+.sv h3{margin:6px 0 6px;font-size:1.25rem}
+.sv p{font-size:.86rem;line-height:1.5;flex:1}
+.sv .price{font-family:var(--mono);margin:14px 0 12px;font-size:.8rem;color:var(--g4)}
+.sv .price b{font-size:1.5rem;color:var(--ink);font-weight:600}
+.sv.feat{background:var(--navy);color:#fff;border-color:var(--navy)}
+.sv.feat p,.sv.feat .price{color:rgba(255,255,255,.7)}
+.sv.feat .price b{color:#fff}
+.sv.feat .tag{color:var(--mint)}
+.sv .pop{position:absolute;top:14px;right:14px;background:var(--gold);color:var(--navy);font-family:var(--mono);font-size:.6rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;padding:5px 9px;border-radius:999px}
+.sv .btn{width:100%}
+.sv:not(.feat) .btn{background:var(--g1);color:var(--ink)}
+.sv:not(.feat) .btn:hover{background:var(--navy);color:#fff}
+
+/* 07 TEAM + REVIEWS */
+.team{display:grid;grid-template-columns:1.1fr .9fr;gap:56px;align-items:center}
+.team .scene{height:min(52vh,480px)}
+.revs{display:grid;gap:12px;margin-top:20px}
+.rev{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:16px 18px}
+.rev .st{color:var(--gold);letter-spacing:2px;font-size:.8rem}
+.rev p{color:#fff;font-size:.98rem;line-height:1.45;margin:4px 0 6px}
+.rev small{font-family:var(--mono);font-size:.68rem;color:rgba(255,255,255,.5);letter-spacing:.06em}
+.ret{display:flex;align-items:baseline;gap:14px;margin-top:14px}
+.ret .key{font-size:3.2rem;color:var(--mint)}
+.ret span{color:rgba(255,255,255,.7);font-size:.9rem}
+
+/* 08 CONTACT */
+.contact .bg{position:absolute;inset:0;background:url(img/skyline.webp) center/cover}
+.contact .shade{position:absolute;inset:0;background:linear-gradient(90deg,rgba(11,29,54,.95),rgba(11,29,54,.82) 55%,rgba(11,29,54,.7))}
+.ct{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+.count{display:flex;gap:10px;margin:18px 0 14px}
+.count div{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.12);border-radius:14px;padding:12px 14px;text-align:center;min-width:76px}
+.count b{display:block;font-family:var(--mono);font-size:1.8rem;font-weight:600;line-height:1.1}
+.count div:first-child b{color:var(--mint)}
+.count small{font-family:var(--mono);font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:rgba(255,255,255,.5)}
+.dl{display:grid;gap:0;border-top:1px solid rgba(255,255,255,.12)}
+.dl div{display:flex;justify-content:space-between;gap:12px;padding:10px 0;border-bottom:1px solid rgba(255,255,255,.12);font-size:.88rem;color:rgba(255,255,255,.8)}
+.dl b{font-family:var(--mono);font-weight:500;color:#fff;white-space:nowrap}
+.dl div.next b{color:var(--mint)}
+.form{background:#fff;color:var(--ink);border-radius:24px;padding:26px 28px;box-shadow:0 50px 90px -40px rgba(0,0,0,.7);position:relative}
+.form .hs{position:absolute;width:120px;height:90px;right:-18px;top:-30px;border-radius:14px;background:url(img/handshake-sm.webp) center/cover;box-shadow:0 20px 40px -20px rgba(0,0,0,.6);transform:rotate(6deg)}
+.form h3{font-size:1.5rem;margin-bottom:4px}
+.form p.s{font-size:.86rem}
+.fld{margin-top:12px}
+.fld label{display:block;font-size:.74rem;font-weight:600;color:var(--g4);margin-bottom:5px}
+.fld input,.fld select{width:100%;padding:12px 14px;border:1px solid var(--g2);border-radius:12px;background:var(--g1);font-size:.95rem;appearance:none;-webkit-appearance:none}
+.fld input:focus,.fld select:focus{outline:none;border-color:var(--mint);background:#fff}
+.fld input.bad{border-color:#d64545}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.err{display:none;color:#d64545;font-size:.82rem;font-weight:600;margin-top:10px}
+.form .btn{width:100%;margin-top:16px}
+.done .tick{width:54px;height:54px;border-radius:50%;background:var(--mint-l);color:var(--mint-d);display:grid;place-items:center;margin-bottom:14px}
+.done .tick svg{width:26px;height:26px}
+footer{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px;margin-top:22px;font-size:.72rem;color:rgba(255,255,255,.45)}
+footer a{color:rgba(255,255,255,.7)}
+
+/* pager */
+.pager{position:fixed;right:24px;top:50%;transform:translateY(-50%);z-index:56;display:flex;flex-direction:column;gap:10px}
+.pager a{display:flex;align-items:center;justify-content:flex-end;gap:10px;text-decoration:none;font-family:var(--mono);font-size:.62rem;color:transparent;transition:color .3s}
+.pager:hover a{color:var(--g3)}
+.pager a i{width:8px;height:8px;border-radius:2px;transform:rotate(45deg);border:1px solid var(--g3);transition:all .35s}
+.pager a.on i{background:var(--mint);border-color:var(--mint);transform:rotate(45deg) scale(1.3)}
+.pnum{position:fixed;left:36px;bottom:20px;z-index:56;font-family:var(--mono);font-size:.78rem;color:var(--g3)}
+.pnum b{color:var(--mint)}
+
+@media (min-width:861px) and (max-height:820px){
+  :root{--hdr:68px}
+  h1{font-size:clamp(2.5rem,4.6vw,4.2rem)}
+  h2{font-size:clamp(1.8rem,3.1vw,2.7rem)}
+  .hero h1{margin:14px 0 14px}
+  .ticker{margin-top:22px}
+  .ctrl{margin-top:14px;gap:12px}
+  .res{padding:20px 24px}
+  .res .key{font-size:2.5rem}
+  .resgrid{margin-top:12px;padding-top:12px}
+  .donutrow{margin-top:12px}
+  .donut{width:96px;height:96px}
+  .save{margin-top:12px;padding:10px 12px}
+  .bars3d{height:min(42vh,340px)}
+  .insights{margin-top:12px}
+  .kept{margin-top:14px;padding:14px 18px}
+  .kept .key{font-size:2rem}
+  .pstats{margin-top:16px}
+  .quote{font-size:1.1rem;margin-top:12px}
+  .svhead{margin-bottom:16px}
+  .sv{padding:16px 18px}
+  .sv .img{height:80px;margin-bottom:12px}
+  .sv .price{margin:10px 0 10px}
+  .revs{margin-top:14px;gap:8px}
+  .rev{padding:12px 16px}
+  .rev p{font-size:.9rem}
+  .count{margin:12px 0 10px}
+  .form{padding:20px 24px}
+  .fld{margin-top:9px}
+  .fld input,.fld select{padding:10px 12px}
+  footer{margin-top:14px}
+}
+@media (min-width:861px) and (max-height:700px){
+  .hero .lead,.svhead p,.cht p.desc,.partner .bio{display:none}
+  .rev:nth-child(3),.insights div:nth-child(3),.sv p{display:none}
+  .creds,.note{display:none}
+  .fine{margin-top:6px}
+  .dl div:nth-child(4){display:none}
+}
+@media (max-width:1100px){nav.main{display:none}}
+
+/* mobile */
+@media (max-width:860px){
+  :root{--hdr:60px}
+  body{font-size:15px}
+  .wrap{padding:0 20px}
+  .logo small,.hcta .tel{display:none}
+  .logo .mk{width:32px;height:32px;font-size:.8rem}
+  .logo b{font-size:1.08rem}
+  .page{height:100svh;min-height:0;padding:calc(var(--hdr) + 8px) 0 calc(16px + env(safe-area-inset-bottom));align-items:stretch}
+  html.fp .page{padding:calc(var(--hdr) + 8px) 0 calc(16px + env(safe-area-inset-bottom))}
+  .page>.wrap{display:flex;flex-direction:column;justify-content:center;gap:14px}
+  h1{font-size:2.3rem}
+  h2{font-size:1.75rem}
+  .label{font-size:.62rem}
+  .hero .shade{background:linear-gradient(0deg,rgba(11,29,54,.97) 0%,rgba(11,29,54,.85) 55%,rgba(11,29,54,.45) 100%)}
+  .hero .wrap{justify-content:flex-end;padding-bottom:30px}
+  .hero h1{margin:10px 0}
+  .hero .lead{font-size:.92rem}
+  .hero .acts{margin-top:16px;gap:8px}
+  .hero .acts .btn{flex:1;padding:13px 10px;font-size:.84rem}
+  .ticker{display:none}
+  .hstat{justify-self:stretch;width:100%}
+  .hstat .glass{transform:none;padding:14px 16px;display:grid;grid-template-columns:auto 1fr;gap:0 16px;align-items:center}
+  .hstat .key{font-size:2rem;margin:2px 0 0}
+  .hstat .sub{font-size:.74rem}
+  .spark{height:52px;margin:0;grid-row:1/4;grid-column:2}
+  .yrs{display:none}
+  .calc,.cht,.inc,.partner,.team,.ct{display:flex;flex-direction:column;gap:12px;height:100%;justify-content:center;align-items:stretch}
+  .calcwrap .ph{display:none}
+  .ctrl{margin-top:10px;gap:10px}
+  .fieldrow{margin-bottom:4px}
+  .fieldrow output{font-size:.95rem}
+  .seg button{padding:7px 4px;font-size:.78rem}
+  .res{transform:none;padding:16px 18px;border-radius:18px}
+  .res .key{font-size:2.1rem}
+  .resgrid{margin-top:10px;padding-top:10px;gap:8px}
+  .resgrid b{font-size:.98rem}
+  .resgrid small{font-size:.56rem}
+  .donutrow{display:none}
+  .save{margin-top:10px;padding:8px 12px;font-size:.78rem}
+  .fine{font-size:.62rem;margin-top:6px}
+  .calc>div:first-child p.desc{display:none}
+  .bigk{font-size:2.6rem;margin:8px 0 4px}
+  .cht p.desc{font-size:.86rem}
+  .cht .seg{margin-top:10px}
+  .bars3d{height:30svh;padding-bottom:26px;gap:2.6%}
+  .bars3d .v{font-size:.58rem}
+  .bars3d .y{font-size:.58rem;bottom:-22px}
+  .insights{display:none}
+  .inc .scene,.partner .scene,.team .scene{order:-1;height:26svh;flex:none;width:100%}
+  .inc p.desc{display:none}
+  .cmp{margin-top:10px;gap:8px}
+  .cmp .row{grid-template-columns:96px 1fr 76px;font-size:.76rem;gap:8px}
+  .cmp .track{height:22px}
+  .kept{margin-top:10px;padding:10px 14px;gap:12px}
+  .kept .key{font-size:1.6rem}
+  .kept p{font-size:.76rem}
+  .partner .bio{font-size:.86rem}
+  .pstats{grid-template-columns:repeat(4,1fr);margin-top:10px}
+  .pstats div{padding:10px 6px 0 0}
+  .pstats b{font-size:1.15rem}
+  .pstats small{font-size:.6rem}
+  .creds,.quote{display:none}
+  .chip{padding:8px 12px}
+  .chip b{font-size:1rem}
+  .chip small{font-size:.52rem}
+  .svhead{flex-direction:column;align-items:flex-start;gap:6px;margin-bottom:10px}
+  .svhead p{font-size:.84rem}
+  .svgrid{grid-template-columns:1fr 1fr;gap:10px;perspective:none}
+  .sv{padding:12px;border-radius:14px;transform:none}
+  .sv .img,.sv p,.sv .pop{display:none}
+  .sv h3{font-size:.98rem;margin:4px 0 2px}
+  .sv .tag{font-size:.54rem}
+  .sv .price{margin:6px 0 8px;font-size:.66rem}
+  .sv .price b{font-size:1.1rem}
+  .sv .btn{padding:8px 10px;font-size:.74rem}
+  .revs{margin-top:8px;gap:8px}
+  .rev{padding:10px 14px}
+  .rev p{font-size:.84rem}
+  .rev:nth-child(n+2){display:none}
+  .ret{margin-top:6px}
+  .ret .key{font-size:2.2rem}
+  .count{margin:10px 0 8px;gap:6px}
+  .count div{min-width:0;flex:1;padding:8px 6px}
+  .count b{font-size:1.3rem}
+  .dl{display:none}
+  .ct>div:first-child p.desc{display:none}
+  .form{padding:16px 18px;border-radius:18px}
+  .form .hs{display:none}
+  .form h3{font-size:1.15rem}
+  .form p.s{display:none}
+  .fld{margin-top:8px}
+  .fld label{font-size:.68rem;margin-bottom:3px}
+  .fld input,.fld select{padding:9px 12px;font-size:16px}
+  .form .btn{margin-top:12px;padding:12px}
+  footer{margin-top:8px;font-size:.6rem}
+  .pager{right:6px;gap:8px}
+  .pager a{font-size:0}
+  .pager a i{width:6px;height:6px}
+  .pnum{left:20px;bottom:calc(6px + env(safe-area-inset-bottom));font-size:.66rem}
+}
+@media (max-width:860px) and (max-height:700px){
+  .hero .lead{display:none}
+  .inc .scene,.partner .scene,.team .scene{height:20svh}
+  .bars3d{height:24svh}
+  .partner .bio,.svhead p,.cht p.desc{display:none}
+  .resgrid div:nth-child(3){display:none}
+  .resgrid{grid-template-columns:1fr 1fr}
+  .save,.fine,footer{display:none}
+  .fld{margin-top:6px}
+}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation:none!important;transition:none!important}
+  .in,.in3d{opacity:1;transform:none}
+}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs><linearGradient id="sg" x1="0" x2="0" y1="0" y2="1"><stop offset="0" stop-color="#2ec48d" stop-opacity=".35"/><stop offset="1" stop-color="#2ec48d" stop-opacity="0"/></linearGradient></defs>
+  <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12h16M14 6l6 6-6 6"/></symbol>
+  <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></symbol>
+</svg>
+<div id="fly" aria-hidden="true"></div>
+
+<header id="hdr">
+  <div class="wrap">
+    <a class="logo" href="#p1" aria-label="Northvale Partners CPA, home"><span class="mk">NV</span><span><b>Northvale Partners</b><small>Chartered Professional Accountants</small></span></a>
+    <nav class="main" aria-label="Main"><a href="#p2">Tax calculator</a><a href="#p3">Results</a><a href="#p4">Incorporation</a><a href="#p6">Pricing</a><a href="#p8">Deadlines</a></nav>
+    <div class="hcta"><a class="tel" href="tel:+14165550142" data-call>416 555 0142</a><a class="btn btn-mint btn-sm" href="#p8">Book a consult</a></div>
+  </div>
+</header>
+<nav class="pager" id="pager" aria-label="Sections"><a href="#p1">Home<i></i></a><a href="#p2">Calculator<i></i></a><a href="#p3">Results<i></i></a><a href="#p4">Incorporate<i></i></a><a href="#p5">Priya<i></i></a><a href="#p6">Pricing<i></i></a><a href="#p7">Clients<i></i></a><a href="#p8">Contact<i></i></a></nav>
+<div class="pnum" id="pnum"><b>01</b> / 08</div>
+
+<main>
+<!-- 01 HERO -->
+<section class="page dark hero" id="p1" data-glyph="#fff">
+  <div class="bg" aria-hidden="true"></div><div class="shade" aria-hidden="true"></div>
+  <div class="amb" aria-hidden="true"></div>
+  <div class="wrap">
+    <div>
+      <span class="label in">Toronto CPA firm &middot; Est. 2011</span>
+      <h1 class="in d1">Every number tells you <em>where to go next.</em></h1>
+      <p class="lead in d2">Tax planning, bookkeeping and year-end accounting for business owners, incorporated professionals and families who want to keep more of what they earn.</p>
+      <div class="acts in d3">
+        <a class="btn btn-mint" href="#p2">Estimate my 2026 tax <svg><use href="#i-arrow"/></svg></a>
+        <a class="btn btn-ghost" href="#p8">Book a consultation</a>
+      </div>
+      <div class="ticker in d4">
+        <div><b data-count="2400" data-suf="+">0</b>returns a year</div>
+        <div><b><span data-count="98">0</span><i>%</i></b>client retention</div>
+        <div><b data-count="15">0</b>years in practice</div>
+      </div>
+    </div>
+    <div class="hstat in d3">
+      <div class="glass">
+        <small>Client tax savings since 2021</small>
+        <div class="key" data-key data-count="38" data-pre="$" data-suf="M+">$0</div>
+        <div class="sub">Legally kept in our clients' pockets (sample)</div>
+        <svg class="spark" viewBox="0 0 300 84" preserveAspectRatio="none" aria-hidden="true"><path class="area" d="M0 76 L50 66 L100 60 L150 48 L200 38 L250 26 L300 8 L300 84 L0 84Z"/><path class="line" d="M0 76 L50 66 L100 60 L150 48 L200 38 L250 26 L300 8"/></svg>
+        <div class="yrs"><span>2021</span><span>2022</span><span>2023</span><span>2024</span><span>2025</span><span>2026</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 02 TAX CALCULATOR -->
+<section class="page" id="p2" data-glyph="#1f9e70">
+  <div class="amb" aria-hidden="true"></div>
+  <div class="wrap calc">
+    <div>
+      <span class="label in">Tax calculator &middot; 2026</span>
+      <h2 class="in d1">What will you <em>owe this year?</em></h2>
+      <p class="desc in d2">Slide your income and see your federal plus provincial tax, your marginal rate, and how much an RRSP contribution could save you.</p>
+      <div class="ctrl in d3">
+        <div><div class="fieldrow"><label for="inc">Employment income</label><output id="incO" class="mono">$120,000</output></div><input type="range" id="inc" min="20000" max="400000" step="1000" value="120000" aria-label="Employment income"></div>
+        <div><div class="fieldrow"><label for="rrsp">RRSP contribution</label><output id="rrspO" class="mono">$10,000</output></div><input type="range" id="rrsp" min="0" max="32000" step="500" value="10000" aria-label="RRSP contribution"></div>
+        <div><div class="fieldrow"><label>Province</label></div><div class="seg" id="prov"><button type="button" class="on" data-p="ON">Ontario</button><button type="button" data-p="BC">British Columbia</button><button type="button" data-p="AB">Alberta</button></div></div>
+      </div>
+    </div>
+    <div class="calcwrap in d2">
+      <div class="ph in3d r" style="background-image:url(img/desk-detail-sm.webp)" aria-hidden="true"></div>
+      <div class="res">
+        <small>Estimated income tax</small>
+        <div class="key mono" id="tTax" data-key>$0</div>
+        <div class="resgrid">
+          <div><small>Effective rate</small><b id="tEff">0%</b></div>
+          <div><small>Marginal rate</small><b id="tMar">0%</b></div>
+          <div><small>Take-home</small><b class="m" id="tNet">$0</b></div>
+        </div>
+        <div class="donutrow">
+          <svg class="donut" viewBox="0 0 120 120" aria-hidden="true"><circle class="t" cx="60" cy="60" r="48"/><circle class="a" id="dA" cx="60" cy="60" r="48" stroke-dasharray="0 302"/><circle class="b" id="dB" cx="60" cy="60" r="48" stroke-dasharray="0 302"/></svg>
+          <div class="brk"><small>How your income is taxed, bracket by bracket</small><div class="bar" id="brBar"></div><div class="leg" id="brLeg"></div></div>
+        </div>
+        <div class="save" id="tSave">Your RRSP contribution saves about <b>$0</b> in tax.</div>
+        <p class="fine">Simplified 2026 estimate using federal and provincial brackets and basic personal amounts only. Excludes CPP, EI, surtaxes and credits. Not tax advice.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- 03 YEAR BY YEAR -->
+<section class="page dark chartpg" id="p3" data-glyph="#2ec48d">
+  <div class="bg" aria-hidden="true"></div><div class="shade" aria-hidden="true"></div>
+  <div class="amb" aria-hidden="true"></div>
+  <div class="wrap cht">
+    <div>
+      <span class="label in">Year by year</span>
+      <h2 class="in d1">Our clients keep <em>more, every year.</em></h2>
+      <div class="bigk mono in d2"><span class="key" id="cKey" data-key>0</span></div>
+      <p class="desc in d2" id="cDesc">Total client tax savings, 2021 to 2026</p>
+      <div class="seg in d3" id="cTabs"><button type="button" class="on" data-s="sav">Tax savings</button><button type="button" data-s="ret">Returns filed</button><button type="button" data-s="ref">Avg. refund</button></div>
+      <div class="insights in d4" id="cIns"></div>
+    </div>
+    <div class="in d2">
+      <div class="bars3d" id="bars"><div class="grid"></div></div>
+      <div class="legend"><span>Actual</span><span class="p">2027 projection</span><span style="margin-left:auto">Sample data</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- 04 INCORPORATION -->
+<section class="page" id="p4" data-glyph="#1f9e70">
+  <div class="amb" aria-hidden="true"></div>
+  <div class="wrap inc">
+    <div class="scene" data-tilt>
+      <div class="stack">
+        <div class="ph in3d" style="background-image:url(img/business-owner.webp);inset:4% 8% 6% 0;--ry:8deg"></div>
+        <div class="chip" style="right:0;top:6%"><small>Ontario small business rate</small><b>12.2<i>%</i></b></div>
+        <div class="chip" style="left:4%;bottom:0;animation-delay:-3s"><small>Top personal rate</small><b>53.53<i>%</i></b></div>
+      </div>
+    </div>
+    <div>
+      <span class="label in">Incorporation calculator</span>
+      <h2 class="in d1">Should you <em>incorporate?</em></h2>
+      <p class="desc in d2">Compare paying personal tax on all your profit with keeping what you don't need inside a corporation.</p>
+      <div class="ctrl in d2">
+        <div><div class="fieldrow"><label for="prof">Business profit</label><output id="profO" class="mono">$250,000</output></div><input type="range" id="prof" min="60000" max="600000" step="5000" value="250000" aria-label="Business profit"></div>
+        <div><div class="fieldrow"><label for="draw">What you pay yourself</label><output id="drawO" class="mono">$110,000</output></div><input type="range" id="draw" min="40000" max="300000" step="5000" value="110000" aria-label="Salary you take"></div>
+      </div>
+      <div class="cmp in d3">
+        <div class="row sole"><span>Sole proprietor</span><div class="track"><i id="bSole"></i></div><b id="vSole">$0</b></div>
+        <div class="row corp"><span>Incorporated</span><div class="track"><i id="bCorp"></i></div><b id="vCorp">$0</b></div>
+      </div>
+      <div class="kept in d4"><span class="key" id="kKey" data-key>$0</span><p>less tax this year by keeping profit in your company. Taxed again when you take it out, so we plan the timing with you.</p></div>
+      <p class="fine">Illustrative Ontario estimate. Assumes active business income under $500,000 and salary taxed with the calculator above.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 05 PARTNER -->
+<section class="page off" id="p5" data-glyph="#1f9e70">
+  <div class="amb" aria-hidden="true"></div>
+  <div class="wrap partner">
+    <div class="scene" data-tilt>
+      <div class="stack">
+        <div class="ph in3d" style="background-image:url(img/client-meeting-sm.webp);width:56%;height:44%;left:0;bottom:4%;--ry:12deg"></div>
+        <div class="ph in3d r" style="background-image:url(img/partner.webp);width:66%;height:96%;right:0;top:0;--ry:-6deg;background-position:center top"></div>
+        <div class="chip" style="left:2%;top:10%"><small>CRA audits defended</small><b>140<i>+</i></b></div>
+      </div>
+    </div>
+    <div>
+      <span class="label in">Meet your accountant</span>
+      <h2 class="in d1">Priya Raman, <em>CPA, CA</em></h2>
+      <p class="bio in d2">After eight years at a Big Four firm, Priya founded Northvale to give owner-managed businesses the same level of planning that large companies get. She explains your taxes with charts, not jargon, and answers your emails herself.</p>
+      <div class="pstats in d3">
+        <div><b class="key" data-key data-count="15">0</b><small>Years in practice</small></div>
+        <div><b><span data-count="2400">0</span><i>+</i></b><small>Returns filed a year</small></div>
+        <div><b>$<span data-count="38">0</span>M<i>+</i></b><small>Client tax savings</small></div>
+        <div><b><span data-count="98">0</span><i>%</i></b><small>Client retention</small></div>
+      </div>
+      <div class="quote in d4">"The best tax return is the one we planned in October, not the one we scrambled to file in April."</div>
+      <div class="creds in d4"><span>CPA Ontario</span><span>CRA Represent a Client</span><span>Former Big Four</span><span>English, Tamil, Hindi</span></div>
+      <p class="note in d4">Fictional persona and sample figures for this demo.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 06 SERVICES -->
+<section class="page" id="p6" data-glyph="#1f9e70">
+  <div class="amb" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="svhead">
+      <div><span class="label in">Services &amp; transparent pricing</span><h2 class="in d1">Fixed fees. <em>No surprises.</em></h2></div>
+      <p class="in d2">Every engagement starts with a free 20-minute review. You get a fixed quote before we begin, and we stay with you all year, not just at tax time.</p>
+    </div>
+    <div class="svgrid">
+      <article class="sv in d1" style="--ry:8deg"><div class="img" style="background-image:url(img/family-sm.webp)"></div><span class="tag">Individuals &amp; families</span><h3>Personal tax</h3><p>T1 returns, rental and investment income, RRSP and FHSA strategy, and family income splitting.</p><div class="price">from <b class="key" data-key>$249</b></div><a class="btn btn-sm" href="#p8" data-svc="Personal tax return">Choose</a></article>
+      <article class="sv feat in d2" style="--ry:3deg"><span class="pop">Most chosen</span><div class="img" style="background-image:url(img/business-owner-sm.webp)"></div><span class="tag">Small business</span><h3>Bookkeeping &amp; tax</h3><p>Monthly bookkeeping, HST filings, payroll and a live dashboard of your numbers.</p><div class="price">from <b>$450</b> / mo</div><a class="btn btn-mint btn-sm" href="#p8" data-svc="Small business bookkeeping and tax">Choose</a></article>
+      <article class="sv in d3" style="--ry:-3deg"><div class="img" style="background-image:url(img/desk-detail-sm.webp)"></div><span class="tag">Corporations</span><h3>Year-end &amp; T2</h3><p>Financial statements, T2 corporate return, salary vs dividend planning and holdco structure.</p><div class="price">from <b>$2,400</b></div><a class="btn btn-sm" href="#p8" data-svc="Corporate year-end and T2">Choose</a></article>
+      <article class="sv in d4" style="--ry:-8deg"><div class="img" style="background-image:url(img/handshake-sm.webp)"></div><span class="tag">When CRA calls</span><h3>Audit support</h3><p>We deal with the CRA for you: reviews, audits, objections and voluntary disclosures.</p><div class="price">from <b>$195</b> / hr</div><a class="btn btn-sm" href="#p8" data-svc="CRA audit support">Choose</a></article>
+    </div>
+    <p class="fine in d4" style="margin-top:14px">Sample pricing for this fictional demo. Plus HST.</p>
+  </div>
+</section>
+
+<!-- 07 TEAM + REVIEWS -->
+<section class="page dark" id="p7" data-glyph="#2ec48d">
+  <div class="amb" aria-hidden="true"></div>
+  <div class="wrap team">
+    <div class="scene" data-tilt>
+      <div class="stack">
+        <div class="ph in3d" style="background-image:url(img/team.webp);inset:0 0 8% 0;--ry:7deg"></div>
+        <div class="chip" style="right:4%;bottom:0"><small>Google rating</small><b>4.9<i>&#9733;</i></b></div>
+      </div>
+    </div>
+    <div>
+      <span class="label in">Clients &amp; team</span>
+      <h2 class="in d1">Five specialists. <em>One clear plan.</em></h2>
+      <div class="ret in d2"><span class="key" data-key data-count="98" data-suf="%">0%</span><span>of clients stay with us year after year</span></div>
+      <div class="revs in d3">
+        <div class="rev"><div class="st">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>Priya restructured how I pay myself and my corporation saved over $21,000 in the first year.</p><small>MARCO D. &middot; CAFE OWNER, LESLIEVILLE</small></div>
+        <div class="rev"><div class="st">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>We finally understand our taxes. The charts she sends us every quarter are better than our bank's.</p><small>THE CARTERS &middot; FAMILY CLIENTS, ETOBICOKE</small></div>
+        <div class="rev"><div class="st">&#9733;&#9733;&#9733;&#9733;&#9733;</div><p>CRA audit closed in six weeks with no reassessment. Calm, organized and always one step ahead.</p><small>DR. A. CHEN &middot; INCORPORATED DENTIST</small></div>
+      </div>
+      <p class="fine in d4">Sample reviews for this fictional demo.</p>
+    </div>
+  </div>
+</section>
+
+<!-- 08 CONTACT -->
+<section class="page dark contact" id="p8" data-glyph="#2ec48d">
+  <div class="bg" aria-hidden="true"></div><div class="shade" aria-hidden="true"></div>
+  <div class="amb" aria-hidden="true"></div>
+  <div class="wrap ct">
+    <div>
+      <span class="label in">Tax season countdown</span>
+      <h2 class="in d1">April 30 is <em>closer than it looks.</em></h2>
+      <div class="count in d2" aria-live="polite">
+        <div><b class="key" id="cdD" data-key>0</b><small>Days</small></div>
+        <div><b id="cdH">00</b><small>Hours</small></div>
+        <div><b id="cdM">00</b><small>Min</small></div>
+        <div><b id="cdS">00</b><small>Sec</small></div>
+      </div>
+      <p class="desc in d2" id="cdTxt">until the 2026 personal tax filing deadline.</p>
+      <div class="dl in d3" id="dl"></div>
+    </div>
+    <form class="form in d2" id="form" novalidate aria-live="polite">
+      <div class="hs" aria-hidden="true"></div>
+      <div id="fwrap">
+        <h3>Book a free 20-minute review</h3>
+        <p class="s">Priya or a senior accountant will call you within one business day.</p>
+        <div class="err" id="err">Please add your name and a valid email or phone number.</div>
+        <div class="fld"><label for="fs">I need help with</label><select id="fs"><option>Personal tax return</option><option>Small business bookkeeping and tax</option><option>Corporate year-end and T2</option><option>Incorporating my business</option><option>CRA audit support</option></select></div>
+        <div class="row2">
+          <div class="fld"><label for="fn">Name</label><input id="fn" autocomplete="name"></div>
+          <div class="fld"><label for="fp">Phone</label><input id="fp" type="tel" inputmode="tel" autocomplete="tel"></div>
+        </div>
+        <div class="fld"><label for="fe">Email</label><input id="fe" type="email" autocomplete="email"></div>
+        <button class="btn btn-mint" type="submit">Book my free review <svg><use href="#i-arrow"/></svg></button>
+      </div>
+      <footer style="color:var(--g3)"><span>Northvale Partners is a fictional firm. Demo by <a href="https://popyakterseo.github.io/" style="color:var(--g4)">Popy Akter</a>.</span><span>Images AI-generated</span></footer>
+    </form>
+  </div>
+</section>
+</main>
+
+<script>
+{
+  const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+  const $ = id => document.getElementById(id);
+  window.dataLayer = window.dataLayer || [];
+  const dl = o => window.dataLayer.push(o);
+  const money = n => "$" + Math.round(n).toLocaleString("en-CA");
+  const root = document.documentElement, mainEl = document.querySelector("main"), hdr = $("hdr");
+  const pages = [...document.querySelectorAll(".page")];
+  const pager = document.querySelectorAll("#pager a"), navl = document.querySelectorAll("nav.main a");
+  const mob = () => innerWidth < 861;
+  let fp = false, idx = 0, curY = 0, lastNav = 0, lastWheel = 0;
+  const DUR = 1050;
+
+  /* ambient glyphs */
+  const CH = "0123456789%$+.".split("");
+  pages.forEach(p => {
+    const a = p.querySelector(".amb"); if (!a) return;
+    const n = mob() ? 7 : 14; let h = "";
+    for (let i = 0; i < n; i++){
+      const s = (mob() ? 14 : 18) + Math.random() * (mob() ? 26 : 46);
+      h += '<span style="left:' + (Math.random() * 96).toFixed(1) + '%;top:' + (Math.random() * 92).toFixed(1) + '%;font-size:' + s.toFixed(0) + 'px;--d:' + (10 + Math.random() * 12).toFixed(1) + 's;--dx:' + (Math.random() * 60 - 30).toFixed(0) + 'px;--dy:' + (Math.random() * 60 - 30).toFixed(0) + 'px;--z:' + (Math.random() * 200 - 100).toFixed(0) + 'px;animation-delay:-' + (Math.random() * 10).toFixed(1) + 's">' + CH[Math.random() * CH.length | 0] + "</span>";
+    }
+    a.innerHTML = h;
+  });
+
+  /* flying digits that collect into the next page's key number */
+  const fly = $("fly");
+  function offs(el, stop){ let x = 0, y = 0; while (el && el !== stop){ x += el.offsetLeft; y += el.offsetTop; el = el.offsetParent; } return {x, y}; }
+  function flyTo(pg){
+    if (reduce || !fp) return;
+    const key = pg.querySelector("[data-key]"); if (!key) return;
+    const o = offs(key, pg); if (!key.offsetWidth) return;
+    const tx = o.x + key.offsetWidth / 2, ty = o.y + key.offsetHeight / 2;
+    const n = mob() ? 22 : 40, col = pg.dataset.glyph || "#2ec48d", alt = ["#c9a45c", col, col];
+    fly.innerHTML = "";
+    const W = innerWidth, H = innerHeight;
+    for (let i = 0; i < n; i++){
+      const s = document.createElement("span");
+      s.textContent = CH[Math.random() * CH.length | 0];
+      const size = 16 + Math.random() * (mob() ? 30 : 54);
+      s.style.fontSize = size + "px"; s.style.color = alt[i % 3];
+      fly.appendChild(s);
+      const side = i % 4, r = Math.random();
+      const sx = side === 0 ? -60 + r * 120 : side === 1 ? W - 60 + r * 120 : r * W;
+      const sy = side < 2 ? r * H : side === 2 ? -60 + Math.random() * 100 : H - 40 + Math.random() * 100;
+      const sz = -500 + Math.random() * 700, rx = Math.random() * 360 - 180, ry = Math.random() * 360 - 180;
+      const mx = (sx + tx) / 2 + (Math.random() * 300 - 150), my = (sy + ty) / 2 + (Math.random() * 240 - 120);
+      const jx = (Math.random() * 40 - 20), jy = (Math.random() * 16 - 8);
+      s.animate([
+        {transform:"translate3d(" + sx + "px," + sy + "px," + sz + "px) rotateX(" + rx + "deg) rotateY(" + ry + "deg)", opacity:0},
+        {transform:"translate3d(" + sx + "px," + sy + "px," + (sz * .6) + "px) rotateX(" + (rx * .7) + "deg) rotateY(" + (ry * .7) + "deg)", opacity:1, offset:.18},
+        {transform:"translate3d(" + mx + "px," + my + "px,260px) rotateX(" + (rx * .3) + "deg) rotateY(" + (ry * .3) + "deg)", opacity:1, offset:.55},
+        {transform:"translate3d(" + (tx - size * .3 + jx) + "px," + (ty - size * .5 + jy) + "px,0) rotateX(0) rotateY(0) scale(.35)", opacity:.9, offset:.94},
+        {transform:"translate3d(" + (tx - size * .3) + "px," + (ty - size * .5) + "px,0) scale(.1)", opacity:0}
+      ], {duration:1250 + Math.random() * 250, delay:i * 12, easing:"cubic-bezier(.6,0,.2,1)", fill:"forwards"});
+    }
+    clearTimeout(flyTo.t);
+    flyTo.t = setTimeout(() => { key.classList.add("hit"); setTimeout(() => key.classList.remove("hit"), 520); }, 1350);
+    setTimeout(() => { if (fly.childElementCount) fly.innerHTML = ""; }, 1900);
+  }
+
+  /* counters */
+  function count(el, force){
+    if (el.dataset.done && !force) return; el.dataset.done = 1;
+    const end = +el.dataset.count, pre = el.dataset.pre || "", suf = el.dataset.suf || "";
+    const fmt = v => pre + Math.round(v).toLocaleString("en-CA") + suf;
+    if (reduce){ el.textContent = fmt(end); return; }
+    const t0 = performance.now();
+    const step = t => { const p = Math.min((t - t0) / 1400, 1); el.textContent = fmt(end * (1 - Math.pow(1 - p, 3))); if (p < 1) requestAnimationFrame(step); };
+    requestAnimationFrame(step);
+  }
+  function activate(i){
+    const pg = pages[i]; pg.classList.add("active");
+    pages.forEach((p, k) => { p.classList.toggle("past", k < i); p.classList.toggle("future", k > i); });
+    pager.forEach(a => a.classList.toggle("on", a.getAttribute("href") === "#" + pg.id));
+    navl.forEach(a => a.classList.toggle("on", a.getAttribute("href") === "#" + pg.id));
+    $("pnum").innerHTML = "<b>" + String(i + 1).padStart(2, "0") + "</b> / 08";
+    hdr.classList.toggle("light", !pg.classList.contains("dark"));
+    setTimeout(() => pg.querySelectorAll("[data-count]").forEach(el => count(el)), fp ? 1250 : 200);
+    if (pg.id === "p3") setTimeout(drawBars, fp ? 700 : 150);
+  }
+
+  /* full-page engine */
+  const setPH = () => root.style.setProperty("--ph", innerHeight + "px");
+  function place(anim){ curY = -idx * innerHeight; mainEl.style.transition = anim ? "" : "none"; mainEl.style.transform = "translate3d(0," + curY + "px,0)"; if (!anim){ void mainEl.offsetHeight; mainEl.style.transition = ""; } }
+  function go(i){
+    i = Math.max(0, Math.min(pages.length - 1, i));
+    if (i === idx){ place(true); return; }
+    idx = i; lastNav = Date.now(); place(true); activate(i); flyTo(pages[i]);
+    try { history.replaceState(null, "", "#" + pages[i].id); } catch(e){}
+    dl({event:"section_view", section:pages[i].id});
+  }
+  function fitsRaw(){ return pages.every(p => { const cs = getComputedStyle(p), pb = parseFloat(cs.paddingBottom), av = p.clientHeight - parseFloat(cs.paddingTop) - pb; return p.querySelector(".wrap").scrollHeight <= av + Math.max(4, pb - 6); }); }
+  function fits(){ root.classList.add("measuring"); const ok = fitsRaw(); root.classList.remove("measuring"); return ok; }
+  const wantFp = () => !reduce && matchMedia("(min-height:480px)").matches;
+  function enableFp(){
+    setPH(); root.classList.add("fp");
+    if (!fits()){ root.classList.remove("fp"); return; }
+    fp = true;
+    const s = pages.findIndex(p => "#" + p.id === location.hash);
+    idx = s > 0 ? s : 0; place(false); activate(idx);
+  }
+  function disableFp(){ fp = false; root.classList.remove("fp"); root.style.removeProperty("--ph"); mainEl.style.transform = ""; pages.forEach(p => p.classList.remove("past", "future")); }
+
+  addEventListener("wheel", e => {
+    if (!fp) return;
+    e.preventDefault();
+    const now = Date.now();
+    if (now - lastNav < DUR + 100){ lastWheel = now; return; }
+    if (now - lastWheel < 140 && now - lastNav < 2600){ lastWheel = now; return; }
+    lastWheel = now;
+    if (Math.abs(e.deltaY) < 8) return;
+    go(idx + (e.deltaY > 0 ? 1 : -1));
+  }, {passive:false});
+  addEventListener("keydown", e => {
+    const tg = e.target.tagName;
+    if (tg === "INPUT" || tg === "SELECT" || tg === "TEXTAREA" || !fp) return;
+    if (Date.now() - lastNav < DUR - 250){ if (/Arrow|Page|Home|End| /.test(e.key)) e.preventDefault(); return; }
+    const k = e.key;
+    if (k === "ArrowDown" || k === "PageDown" || (k === " " && !e.shiftKey)){ e.preventDefault(); go(idx + 1); }
+    else if (k === "ArrowUp" || k === "PageUp" || (k === " " && e.shiftKey)){ e.preventDefault(); go(idx - 1); }
+    else if (k === "Home"){ e.preventDefault(); go(0); }
+    else if (k === "End"){ e.preventDefault(); go(pages.length - 1); }
+  });
+  let tx0 = 0, ty0 = 0, tt0 = 0, dragY = 0, dragging = false, axis = null, raf = 0;
+  const applyDrag = () => { raf = 0; const edge = (idx === 0 && dragY > 0) || (idx === pages.length - 1 && dragY < 0); curY = -idx * innerHeight + dragY * (edge ? .25 : .9); mainEl.style.transform = "translate3d(0," + curY + "px,0)"; };
+  addEventListener("touchstart", e => {
+    if (e.touches.length > 1) return;
+    const tg = e.target.tagName; if (tg === "INPUT" || tg === "SELECT") return;
+    tx0 = e.touches[0].clientX; ty0 = e.touches[0].clientY; tt0 = Date.now(); dragY = 0; axis = null; dragging = true;
+  }, {passive:true});
+  addEventListener("touchmove", e => {
+    if (!dragging) return;
+    const dx = e.touches[0].clientX - tx0, dy = e.touches[0].clientY - ty0;
+    if (!axis){ if (Math.abs(dx) < 8 && Math.abs(dy) < 8) return; axis = Math.abs(dy) > Math.abs(dx) ? "y" : "x"; if (axis === "y" && fp) mainEl.style.transition = "none"; }
+    if (axis !== "y" || !fp) return;
+    if (e.cancelable) e.preventDefault();
+    dragY = dy; if (!raf) raf = requestAnimationFrame(applyDrag);
+  }, {passive:false});
+  addEventListener("touchend", () => {
+    if (!dragging) return; dragging = false;
+    if (!fp || axis !== "y") return;
+    if (raf){ cancelAnimationFrame(raf); raf = 0; applyDrag(); }
+    mainEl.style.transition = "";
+    const v = Math.abs(dragY) / Math.max(1, Date.now() - tt0);
+    if (Math.abs(dragY) > innerHeight * .14 || (v > .35 && Math.abs(dragY) > 30)) go(idx + (dragY < 0 ? 1 : -1));
+    else place(true);
+  }, {passive:true});
+  addEventListener("touchcancel", () => { if (fp && dragging){ dragging = false; mainEl.style.transition = ""; place(true); } }, {passive:true});
+  document.querySelectorAll('a[href^="#p"]').forEach(a => a.addEventListener("click", e => {
+    if (!fp) return; const i = pages.findIndex(p => "#" + p.id === a.getAttribute("href"));
+    if (i > -1){ e.preventDefault(); go(i); }
+  }));
+  document.addEventListener("focusin", e => { if (!fp) return; const pg = e.target.closest && e.target.closest(".page"), i = pages.indexOf(pg); if (i > -1 && i !== idx){ pages.forEach(p => p.scrollTop = 0); go(i); } });
+  let rz, lastW = innerWidth;
+  addEventListener("resize", () => { clearTimeout(rz); rz = setTimeout(() => {
+    const ae = document.activeElement; if (ae && /INPUT|SELECT/.test(ae.tagName) && ae.type !== "range" && innerWidth === lastW) return;
+    lastW = innerWidth;
+    if (wantFp()){ if (!fp) enableFp(); else { setPH(); if (!fits()) disableFp(); else place(false); } } else if (fp) disableFp();
+  }, 150); });
+  const io = new IntersectionObserver(es => { if (fp) return; es.forEach(e => { if (e.isIntersecting && e.intersectionRatio > .45) activate(pages.indexOf(e.target)); }); }, {threshold:[0,.46,.7]});
+  pages.forEach(p => io.observe(p));
+
+  /* mouse tilt */
+  if (!reduce && matchMedia("(pointer:fine)").matches){
+    let tr = 0;
+    addEventListener("mousemove", e => { if (tr) return; tr = requestAnimationFrame(() => { tr = 0;
+      const st = pages[idx].querySelector(".stack"); if (!st) return;
+      const x = e.clientX / innerWidth - .5, y = e.clientY / innerHeight - .5;
+      st.style.setProperty("--ty", (x * 10).toFixed(2) + "deg"); st.style.setProperty("--tx", (-y * 6).toFixed(2) + "deg");
+    }); }, {passive:true});
+  }
+
+  /* number tween for live outputs */
+  function tween(el, to, fmt){
+    const from = +(el.dataset.v || 0); el.dataset.v = to;
+    if (reduce){ el.textContent = fmt(to); return; }
+    cancelAnimationFrame(el._r); const t0 = performance.now();
+    const st = t => { const p = Math.min((t - t0) / 500, 1), e = 1 - Math.pow(1 - p, 3); el.textContent = fmt(from + (to - from) * e); if (p < 1) el._r = requestAnimationFrame(st); };
+    el._r = requestAnimationFrame(st);
+  }
+  const pct = v => v.toFixed(1) + "%";
+  const sliderFill = r => r.style.setProperty("--p", ((r.value - r.min) / (r.max - r.min) * 100) + "%");
+
+  /* tax algorithm: simplified 2026 brackets (illustrative) */
+  const FED = {b:[[58523,.14],[117045,.205],[181440,.26],[258482,.29],[Infinity,.33]], bpa:16452};
+  const PROV = {
+    ON:{b:[[53891,.0505],[107785,.0915],[150000,.1116],[220000,.1216],[Infinity,.1316]], bpa:12989},
+    BC:{b:[[50363,.0506],[100728,.077],[115648,.105],[140430,.1229],[190405,.147],[265545,.168],[Infinity,.205]], bpa:13216},
+    AB:{b:[[61200,.08],[154259,.10],[185111,.12],[246813,.13],[370220,.14],[Infinity,.15]], bpa:22769}
+  };
+  function bracketTax(inc, t){
+    let tax = 0, prev = 0, parts = [], marg = t.b[0][1];
+    for (const [top, r] of t.b){ if (inc <= prev) break; const amt = Math.min(inc, top) - prev; tax += amt * r; parts.push([amt, r]); marg = r; prev = top; }
+    return {tax:Math.max(0, tax - t.bpa * t.b[0][1]), parts, marg};
+  }
+  function totalTax(inc, prov){
+    const f = bracketTax(inc, FED), p = bracketTax(inc, PROV[prov]);
+    return {tax:f.tax + p.tax, marg:f.marg + p.marg, parts:f.parts.map((x, i) => [x[0], x[1]]), pParts:p.parts};
+  }
+  let prov = "ON";
+  const BC = ["#2ec48d", "#7fd9b6", "#c9a45c", "#e2c98f", "#f0e6cf"];
+  function calc(){
+    const inc = +$("inc").value, rr = Math.min(+$("rrsp").value, inc * .18);
+    [$("inc"), $("rrsp")].forEach(sliderFill);
+    $("incO").textContent = money(inc); $("rrspO").textContent = money(+$("rrsp").value);
+    const t = totalTax(inc - rr, prov), t0 = totalTax(inc, prov);
+    tween($("tTax"), t.tax, money);
+    tween($("tEff"), t.tax / inc * 100, pct);
+    tween($("tMar"), t.marg * 100, pct);
+    tween($("tNet"), inc - t.tax, money);
+    const C = 2 * Math.PI * 48, a = t.tax / inc * C;
+    $("dA").setAttribute("stroke-dasharray", a + " " + C);
+    $("dB").setAttribute("stroke-dasharray", (C - a) + " " + C); $("dB").setAttribute("stroke-dashoffset", -a);
+    const tot = inc - rr;
+    $("brBar").innerHTML = t.parts.map((p, i) => '<i style="width:' + (p[0] / tot * 100) + '%;background:' + BC[i] + '"></i>').join("");
+    $("brLeg").innerHTML = t.parts.map((p, i) => '<span style="--c:' + BC[i] + '">' + (p[1] * 100).toFixed(1).replace(".0", "") + "% fed</span>").join("");
+    $("tSave").innerHTML = rr > 0 ? "Your " + money(rr) + " RRSP contribution saves about <b>" + money(t0.tax - t.tax) + "</b> in tax this year." : "Add an RRSP contribution to see how much tax it saves.";
+    $("tSave").dataset.v = t0.tax - t.tax;
+    incCalc();
+  }
+  ["inc", "rrsp"].forEach(id => $(id).addEventListener("input", calc));
+  ["inc", "rrsp"].forEach(id => $(id).addEventListener("change", () => dl({event:"calculator_use", tool:"tax", income:+$("inc").value})));
+  $("prov").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; prov = b.dataset.p; $("prov").querySelectorAll("button").forEach(x => x.classList.toggle("on", x === b)); calc(); dl({event:"calculator_use", tool:"tax", province:prov}); });
+
+  /* incorporation algorithm (Ontario) */
+  function incCalc(){
+    const P = +$("prof").value; let S = +$("draw").value;
+    if (S > P){ S = P; }
+    [$("prof"), $("draw")].forEach(sliderFill);
+    $("profO").textContent = money(P); $("drawO").textContent = money(+$("draw").value);
+    const sole = totalTax(P, "ON").tax;
+    const corp = (P - S) * .122 + totalTax(S, "ON").tax;
+    const mx = Math.max(sole, corp, 1);
+    $("bSole").style.width = (sole / mx * 100) + "%"; $("bCorp").style.width = (corp / mx * 100) + "%";
+    tween($("vSole"), sole, money); tween($("vCorp"), corp, money);
+    tween($("kKey"), Math.max(0, sole - corp), money);
+  }
+  ["prof", "draw"].forEach(id => { $(id).addEventListener("input", incCalc); $(id).addEventListener("change", () => dl({event:"calculator_use", tool:"incorporation", profit:+$("prof").value})); });
+
+  /* year-by-year chart */
+  const YRS = ["2021", "2022", "2023", "2024", "2025", "2026", "2027"];
+  const DS = {
+    sav:{v:[3.1, 4.2, 5.0, 5.9, 6.8, 7.6, 8.4], f:v => "$" + v.toFixed(1) + "M", key:"$38M+", desc:"Total client tax savings, 2021 to 2026", ins:[["+145%","growth in yearly savings since 2021"],["$7.6M","saved for clients in 2026"],["$3,170","average saving per return"]]},
+    ret:{v:[1450, 1620, 1810, 1990, 2210, 2400, 2600], f:v => Math.round(v).toLocaleString("en-CA"), key:"2,400+", desc:"Personal and corporate returns filed per year", ins:[["+66%","more returns filed since 2021"],["2,400","returns filed in 2026"],["4.2 days","average turnaround time"]]},
+    ref:{v:[1820, 1950, 2140, 2290, 2410, 2560, 2700], f:v => "$" + Math.round(v).toLocaleString("en-CA"), key:"$2,560", desc:"Average personal tax refund for our clients", ins:[["+41%","higher average refund since 2021"],["$2,560","average refund in 2026"],["38%","of refunds from missed credits we found"]]}
+  };
+  let ds = "sav";
+  const bars = $("bars");
+  bars.insertAdjacentHTML("beforeend", YRS.map((y, i) => '<div class="col' + (i === 6 ? " proj" : "") + '"><div class="b"></div><span class="v"></span><span class="y">' + y + (i === 6 ? "p" : "") + "</span></div>").join(""));
+  function drawBars(){
+    const d = DS[ds], mx = Math.max(...d.v) * 1.12;
+    bars.querySelectorAll(".col").forEach((c, i) => {
+      const h = d.v[i] / mx * 100;
+      c.querySelector(".b").style.height = h + "%";
+      c.querySelector(".v").style.setProperty("--h", h + "%");
+      c.querySelector(".v").textContent = d.f(d.v[i]);
+    });
+    bars.parentElement.classList.add("show");
+    $("cKey").textContent = d.key; $("cDesc").textContent = d.desc;
+    $("cIns").innerHTML = d.ins.map(x => "<div><b>" + x[0] + "</b><span>" + x[1] + "</span></div>").join("");
+  }
+  $("cKey").textContent = DS.sav.key;
+  $("cIns").innerHTML = DS.sav.ins.map(x => "<div><b>" + x[0] + "</b><span>" + x[1] + "</span></div>").join("");
+  $("cTabs").addEventListener("click", e => { const b = e.target.closest("button"); if (!b) return; ds = b.dataset.s; $("cTabs").querySelectorAll("button").forEach(x => x.classList.toggle("on", x === b)); drawBars(); dl({event:"chart_toggle", series:ds}); });
+
+  /* deadline countdown */
+  const DL = [
+    ["RRSP contribution deadline (2026 tax year)", new Date("2027-03-01T23:59:59-05:00")],
+    ["Personal tax filing and payment", new Date("2027-04-30T23:59:59-04:00")],
+    ["Self-employed filing deadline", new Date("2027-06-15T23:59:59-04:00")],
+    ["Corporate T2 (Dec 31 year-end)", new Date("2027-06-30T23:59:59-04:00")]
+  ];
+  const fmtD = d => d.toLocaleDateString("en-CA", {month:"short", day:"numeric", year:"numeric", timeZone:"America/Toronto"});
+  const TGT = DL[1][1];
+  function tick(){
+    const now = Date.now();
+    let ms = Math.max(0, TGT - now);
+    const d = Math.floor(ms / 864e5), h = Math.floor(ms / 36e5) % 24, m = Math.floor(ms / 6e4) % 60, s = Math.floor(ms / 1e3) % 60;
+    $("cdD").textContent = d; $("cdH").textContent = String(h).padStart(2, "0"); $("cdM").textContent = String(m).padStart(2, "0"); $("cdS").textContent = String(s).padStart(2, "0");
+    const nextI = DL.findIndex(x => x[1] > now);
+    $("dl").innerHTML = DL.map((x, i) => '<div class="' + (i === nextI ? "next" : "") + '"><span>' + x[0] + "</span><b>" + fmtD(x[1]) + "</b></div>").join("");
+  }
+  tick(); setInterval(tick, 1000);
+
+  /* services and form */
+  document.querySelectorAll("[data-svc]").forEach(a => a.addEventListener("click", () => { $("fs").value = a.dataset.svc; dl({event:"service_select", service:a.dataset.svc}); }));
+  $("form").addEventListener("submit", e => {
+    e.preventDefault();
+    const n = $("fn"), p = $("fp"), m = $("fe");
+    const okN = n.value.trim().length > 1, okP = p.value.replace(/\D/g, "").length >= 10, okE = /^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(m.value.trim());
+    const ok = okN && (okP || okE);
+    n.classList.toggle("bad", !okN); p.classList.toggle("bad", okN && !(okP || okE)); m.classList.toggle("bad", okN && !(okP || okE));
+    $("err").style.display = ok ? "none" : "block";
+    if (!ok) return;
+    const svc = $("fs").value, nm = n.value.trim().split(" ")[0].replace(/[<>&"]/g, "");
+    dl({event:"generate_lead", service:svc, estimated_tax:Math.round(+$("tTax").dataset.v || 0)});
+    $("fwrap").innerHTML = '<div class="done"><div class="tick"><svg><use href="#i-check"/></svg></div><h3>Thank you, ' + nm + '.</h3><p class="s" style="display:block">Your free review for <b>' + svc.replace(/[<>&"]/g, "") + '</b> is requested. We will call you within one business day. This is a demo form, so nothing was sent.</p></div>';
+  });
+  document.querySelectorAll("[data-call]").forEach(a => a.addEventListener("click", () => dl({event:"click_to_call"})));
+
+  /* start */
+  calc();
+  if (wantFp()) enableFp(); else activate(0);
+  const recheck = () => { if (!fp && wantFp()) enableFp(); else if (fp && !fits()) disableFp(); };
+  try { document.fonts.ready.then(recheck); } catch(e){}
+  addEventListener("load", recheck);
+}
+</script>
+</body>
+</html>

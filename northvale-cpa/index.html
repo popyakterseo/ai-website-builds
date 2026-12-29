@@ -469,6 +469,59 @@ footer a{color:rgba(255,255,255,.7)}
   *,*::before,*::after{animation:none!important;transition:none!important}
   .in,.in3d{opacity:1;transform:none}
 }
+
+/* ===== ELECTRO VIBE ===== */
+@property --ea{syntax:"<angle>";inherits:false;initial-value:0deg}
+.circ{position:absolute;inset:0;z-index:1;pointer-events:none;width:100%;height:100%}
+.circ path{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.circ .base{stroke:rgba(31,158,112,.10);stroke-width:1.2}
+.dark .circ .base{stroke:rgba(46,196,141,.14)}
+.circ .pulse{stroke:var(--mint);stroke-width:2;stroke-dasharray:60 1400;stroke-dashoffset:1460;animation:pulse var(--pd,5s) linear infinite;animation-delay:var(--pdl,0s);opacity:.55}
+.dark .circ .pulse{opacity:.95}
+.circ .pulse.g{stroke:#7fe7ff}
+.circ .pulse.w{stroke-width:7;opacity:.18}
+.dark .circ .pulse.w{opacity:.28}
+.circ circle{fill:var(--mint);opacity:.35}
+.dark .circ circle{opacity:.6}
+@keyframes pulse{to{stroke-dashoffset:0}}
+.page:not(.active) .circ .pulse,.moving .circ .pulse,.moving .ebord::before{animation-play-state:paused}
+.scan{position:absolute;inset:0;z-index:1;pointer-events:none;background:repeating-linear-gradient(0deg,rgba(255,255,255,.022) 0 1px,transparent 1px 4px)}
+.page:not(.dark) .scan{display:none}
+/* neon numbers */
+.dark .key,.res .key,.hstat .key{text-shadow:0 0 8px rgba(46,196,141,.55),0 0 26px rgba(46,196,141,.35)}
+.active .key{animation:flick 1.6s steps(1) 1}
+.fp .active .key{animation-delay:1.25s}
+@keyframes flick{0%{opacity:1}6%{opacity:.25}9%{opacity:1}13%{opacity:.4}16%{opacity:1}100%{opacity:1}}
+.key.hit{transform:scale(1.1);text-shadow:0 0 6px #fff,0 0 22px var(--mint),0 0 48px var(--mint)}
+#fly span{text-shadow:0 0 6px currentColor,0 0 16px currentColor}
+/* electric animated borders */
+.ebord{position:relative;isolation:isolate}
+.ebord::before{content:"";position:absolute;inset:-1.5px;border-radius:inherit;padding:1.5px;background:conic-gradient(from var(--ea),transparent 0 62%,rgba(46,196,141,.25) 70%,var(--mint) 80%,#7fe7ff 84%,transparent 90%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;animation:espin 4s linear infinite;pointer-events:none;z-index:2}
+.ebord::after{content:"";position:absolute;inset:0;border-radius:inherit;box-shadow:0 0 0 1px rgba(46,196,141,.18),0 0 40px -12px rgba(46,196,141,.55);pointer-events:none;z-index:-1}
+@keyframes espin{to{--ea:360deg}}
+.page:not(.active) .ebord::before{animation-play-state:paused}
+/* buttons charge up */
+.btn-mint{position:relative;overflow:hidden}
+.btn-mint::after{content:"";position:absolute;top:0;bottom:0;width:40%;left:-60%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.75),transparent);transform:skewX(-20deg);animation:zap 3.6s ease-in-out infinite}
+@keyframes zap{0%,70%{left:-60%}100%{left:130%}}
+.btn-mint:hover{box-shadow:0 0 0 2px rgba(46,196,141,.35),0 0 26px rgba(46,196,141,.8),0 0 60px rgba(46,196,141,.35)}
+/* range thumb glow */
+input[type=range]::-webkit-slider-thumb{box-shadow:0 0 0 4px rgba(46,196,141,.18),0 0 16px rgba(46,196,141,.6)}
+/* 3D bars neon edge */
+.bars3d .b{box-shadow:14px 0 0 -2px rgba(31,158,112,.45),0 0 40px -6px rgba(46,196,141,.85),inset 0 0 18px rgba(216,245,234,.25)}
+.bars3d .grid{background:repeating-linear-gradient(0deg,rgba(46,196,141,.12) 0 1px,transparent 1px 25%),repeating-linear-gradient(90deg,rgba(46,196,141,.06) 0 1px,transparent 1px 14.28%)}
+/* lightning + spark layer */
+#zap{position:fixed;inset:0;z-index:57;pointer-events:none;width:100%;height:100%}
+#zap path{fill:none;stroke:#e9fff7;stroke-width:2;stroke-linejoin:miter}
+#zap path.gl{stroke:#2ec48d;stroke-width:9;opacity:.35}
+#zap path.thin{stroke-width:1;opacity:.7}
+#zap circle{fill:none;stroke:var(--mint);stroke-width:3}
+#zap line{stroke:#bff5df;stroke-width:2.5;stroke-linecap:round}
+.dark .label::before,.label::before{box-shadow:0 0 8px var(--mint)}
+.logo .mk{box-shadow:0 0 0 1px rgba(46,196,141,.4),0 0 18px rgba(46,196,141,.55);animation:mkp 3s ease-in-out infinite}
+@keyframes mkp{50%{box-shadow:0 0 0 1px rgba(46,196,141,.6),0 0 28px rgba(46,196,141,.85)}}
+.pager a.on i{box-shadow:0 0 10px var(--mint)}
+@media (prefers-reduced-motion:reduce){.circ .pulse,.ebord::before,.btn-mint::after{display:none}}
 </style>
 </head>
 <body>
@@ -478,6 +531,7 @@ footer a{color:rgba(255,255,255,.7)}
   <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></symbol>
 </svg>
 <div id="fly" aria-hidden="true"></div>
+<svg id="zap" aria-hidden="true"></svg>
 
 <header id="hdr">
   <div class="wrap">
@@ -510,7 +564,7 @@ footer a{color:rgba(255,255,255,.7)}
       </div>
     </div>
     <div class="hstat in d3">
-      <div class="glass">
+      <div class="glass ebord">
         <small>Client tax savings since 2021</small>
         <div class="key" data-key data-count="38" data-pre="$" data-suf="M+">$0</div>
         <div class="sub">Legally kept in our clients' pockets (sample)</div>
@@ -537,7 +591,7 @@ footer a{color:rgba(255,255,255,.7)}
     </div>
     <div class="calcwrap in d2">
       <div class="ph in3d r" style="background-image:url(img/desk-detail-sm.webp)" aria-hidden="true"></div>
-      <div class="res">
+      <div class="res ebord">
         <small>Estimated income tax</small>
         <div class="key mono" id="tTax" data-key>$0</div>
         <div class="resgrid">
@@ -599,7 +653,7 @@ footer a{color:rgba(255,255,255,.7)}
         <div class="row sole"><span>Sole proprietor</span><div class="track"><i id="bSole"></i></div><b id="vSole">$0</b></div>
         <div class="row corp"><span>Incorporated</span><div class="track"><i id="bCorp"></i></div><b id="vCorp">$0</b></div>
       </div>
-      <div class="kept in d4"><span class="key" id="kKey" data-key>$0</span><p>less tax this year by keeping profit in your company. Taxed again when you take it out, so we plan the timing with you.</p></div>
+      <div class="kept ebord in d4"><span class="key" id="kKey" data-key>$0</span><p>less tax this year by keeping profit in your company. Taxed again when you take it out, so we plan the timing with you.</p></div>
       <p class="fine">Illustrative Ontario estimate. Assumes active business income under $500,000 and salary taxed with the calculator above.</p>
     </div>
   </div>
@@ -643,7 +697,7 @@ footer a{color:rgba(255,255,255,.7)}
     </div>
     <div class="svgrid">
       <article class="sv in d1" style="--ry:8deg"><div class="img" style="background-image:url(img/family-sm.webp)"></div><span class="tag">Individuals &amp; families</span><h3>Personal tax</h3><p>T1 returns, rental and investment income, RRSP and FHSA strategy, and family income splitting.</p><div class="price">from <b class="key" data-key>$249</b></div><a class="btn btn-sm" href="#p8" data-svc="Personal tax return">Choose</a></article>
-      <article class="sv feat in d2" style="--ry:3deg"><span class="pop">Most chosen</span><div class="img" style="background-image:url(img/business-owner-sm.webp)"></div><span class="tag">Small business</span><h3>Bookkeeping &amp; tax</h3><p>Monthly bookkeeping, HST filings, payroll and a live dashboard of your numbers.</p><div class="price">from <b>$450</b> / mo</div><a class="btn btn-mint btn-sm" href="#p8" data-svc="Small business bookkeeping and tax">Choose</a></article>
+      <article class="sv feat ebord in d2" style="--ry:3deg"><span class="pop">Most chosen</span><div class="img" style="background-image:url(img/business-owner-sm.webp)"></div><span class="tag">Small business</span><h3>Bookkeeping &amp; tax</h3><p>Monthly bookkeeping, HST filings, payroll and a live dashboard of your numbers.</p><div class="price">from <b>$450</b> / mo</div><a class="btn btn-mint btn-sm" href="#p8" data-svc="Small business bookkeeping and tax">Choose</a></article>
       <article class="sv in d3" style="--ry:-3deg"><div class="img" style="background-image:url(img/desk-detail-sm.webp)"></div><span class="tag">Corporations</span><h3>Year-end &amp; T2</h3><p>Financial statements, T2 corporate return, salary vs dividend planning and holdco structure.</p><div class="price">from <b>$2,400</b></div><a class="btn btn-sm" href="#p8" data-svc="Corporate year-end and T2">Choose</a></article>
       <article class="sv in d4" style="--ry:-8deg"><div class="img" style="background-image:url(img/handshake-sm.webp)"></div><span class="tag">When CRA calls</span><h3>Audit support</h3><p>We deal with the CRA for you: reviews, audits, objections and voluntary disclosures.</p><div class="price">from <b>$195</b> / hr</div><a class="btn btn-sm" href="#p8" data-svc="CRA audit support">Choose</a></article>
     </div>
@@ -692,7 +746,7 @@ footer a{color:rgba(255,255,255,.7)}
       <p class="desc in d2" id="cdTxt">until the 2026 personal tax filing deadline.</p>
       <div class="dl in d3" id="dl"></div>
     </div>
-    <form class="form in d2" id="form" novalidate aria-live="polite">
+    <form class="form ebord in d2" id="form" novalidate aria-live="polite">
       <div class="hs" aria-hidden="true"></div>
       <div id="fwrap">
         <h3>Book a free 20-minute review</h3>
@@ -769,9 +823,79 @@ footer a{color:rgba(255,255,255,.7)}
         {transform:"translate3d(" + (tx - size * .3) + "px," + (ty - size * .5) + "px,0) scale(.1)", opacity:0}
       ], {duration:1250 + Math.random() * 250, delay:i * 12, easing:"cubic-bezier(.6,0,.2,1)", fill:"forwards"});
     }
-    clearTimeout(flyTo.t);
-    flyTo.t = setTimeout(() => { key.classList.add("hit"); setTimeout(() => key.classList.remove("hit"), 520); }, 1350);
+    clearTimeout(flyTo.t); setTimeout(lightning, 120);
+    flyTo.t = setTimeout(() => { key.classList.add("hit"); spark(key); setTimeout(() => key.classList.remove("hit"), 520); }, 1350);
     setTimeout(() => { if (fly.childElementCount) fly.innerHTML = ""; }, 1900);
+  }
+
+
+  /* ===== electro: circuit traces per page ===== */
+  const NS = "http://www.w3.org/2000/svg";
+  function circuits(){
+    const W = innerWidth, H = innerHeight, n = mob() ? 5 : 9;
+    pages.forEach((p, pi) => {
+      let svg = p.querySelector(".circ");
+      if (!svg){ svg = document.createElementNS(NS, "svg"); svg.setAttribute("class", "circ"); svg.setAttribute("aria-hidden", "true"); p.insertBefore(svg, p.querySelector(".wrap")); const sc = document.createElement("div"); sc.className = "scan"; p.insertBefore(sc, svg); }
+      svg.setAttribute("viewBox", "0 0 " + W + " " + H); svg.setAttribute("preserveAspectRatio", "none");
+      let h = "";
+      for (let i = 0; i < n; i++){
+        const g = 24; const snap = v => Math.round(v / g) * g;
+        const edge = i % 4; let x, y;
+        if (edge === 0){ x = 0; y = snap(Math.random() * H); } else if (edge === 1){ x = W; y = snap(Math.random() * H); } else if (edge === 2){ x = snap(Math.random() * W); y = 0; } else { x = snap(Math.random() * W); y = H; }
+        let d = "M" + x + " " + y, horiz = edge < 2;
+        const steps = 3 + (Math.random() * 3 | 0);
+        for (let k = 0; k < steps; k++){
+          const len = snap(60 + Math.random() * (mob() ? 140 : 280));
+          if (horiz){ x += edge === 1 ? -len : len; } else { y += edge === 3 ? -len : len; }
+          if (k % 2 === 1){ const dg = snap(30 + Math.random() * 60) * (Math.random() < .5 ? -1 : 1); x += dg; y += horiz ? dg : dg; }
+          x = Math.max(-10, Math.min(W + 10, x)); y = Math.max(-10, Math.min(H + 10, y));
+          d += " L" + x + " " + y; horiz = !horiz;
+        }
+        const dur = (3.5 + Math.random() * 4).toFixed(2), dl = (-Math.random() * 6).toFixed(2);
+        const cl = "pulse" + (i % 3 === 2 ? " g" : ""), st = '" pathLength="1460" style="--pd:' + dur + "s;--pdl:" + dl + 's" d="' + d + '"/>';
+        h += '<path class="base" d="' + d + '"/><path class="' + cl + ' w' + st + '<path class="' + cl + st + '<circle cx="' + x + '" cy="' + y + '" r="3"/>';
+      }
+      svg.innerHTML = h;
+    });
+  }
+  circuits();
+  let crz; addEventListener("resize", () => { clearTimeout(crz); crz = setTimeout(circuits, 300); });
+
+  /* ===== electro: lightning arc + spark burst ===== */
+  const zap = $("zap");
+  function bolt(x1, y1, x2, y2, segs, jag){
+    let d = "M" + x1 + " " + y1;
+    for (let i = 1; i < segs; i++){
+      const t = i / segs, nx = x1 + (x2 - x1) * t, ny = y1 + (y2 - y1) * t;
+      const ox = (Math.random() - .5) * jag, oy = (Math.random() - .5) * jag;
+      d += " L" + (nx + ox).toFixed(1) + " " + (ny + oy).toFixed(1);
+    }
+    return d + " L" + x2 + " " + y2;
+  }
+  function lightning(){
+    if (reduce || !fp) return;
+    const W = innerWidth, H = innerHeight;
+    zap.setAttribute("viewBox", "0 0 " + W + " " + H);
+    const y = H * (.3 + Math.random() * .4), fromLeft = Math.random() < .5;
+    const main = bolt(fromLeft ? -20 : W + 20, y - 80 + Math.random() * 160, fromLeft ? W + 20 : -20, y - 80 + Math.random() * 160, 18, 70);
+    const br = bolt(W * (.3 + Math.random() * .4), y, W * Math.random(), Math.random() < .5 ? -10 : H + 10, 8, 50);
+    zap.innerHTML = '<path class="gl" d="' + main + '"/><path d="' + main + '"/><path class="thin" d="' + br + '"/>';
+    zap.animate([{opacity:0},{opacity:1,offset:.08},{opacity:.2,offset:.2},{opacity:1,offset:.3},{opacity:0}], {duration:420, easing:"linear"});
+    setTimeout(() => { if (!sparkOn) zap.innerHTML = ""; }, 440);
+  }
+  let sparkOn = 0;
+  function spark(el){
+    if (reduce || !el.offsetWidth) return;
+    const r = el.getBoundingClientRect(), cx = r.left + r.width / 2, cy = r.top + r.height / 2;
+    zap.setAttribute("viewBox", "0 0 " + innerWidth + " " + innerHeight);
+    let h = '<circle cx="' + cx + '" cy="' + cy + '" r="10"/>';
+    const n = 12;
+    for (let i = 0; i < n; i++){ const a = i / n * Math.PI * 2 + Math.random() * .3, r1 = 14 + Math.random() * 10; h += '<line x1="' + (cx + Math.cos(a) * r1) + '" y1="' + (cy + Math.sin(a) * r1) + '" x2="' + (cx + Math.cos(a) * (r1 + 12)) + '" y2="' + (cy + Math.sin(a) * (r1 + 12)) + '" data-a="' + a + '"/>'; }
+    zap.innerHTML = h; sparkOn = 1;
+    const ring = zap.querySelector("circle");
+    ring.animate([{r:10, opacity:1}, {r:Math.max(r.width, 80) * .9, opacity:0}], {duration:650, easing:"cubic-bezier(.2,.7,.2,1)", fill:"forwards"});
+    zap.querySelectorAll("line").forEach(l => { const a = +l.dataset.a, dd = 40 + Math.random() * 50; l.animate([{transform:"translate(0,0)", opacity:1}, {transform:"translate(" + Math.cos(a) * dd + "px," + Math.sin(a) * dd + "px)", opacity:0}], {duration:520 + Math.random() * 200, easing:"cubic-bezier(.2,.7,.2,1)", fill:"forwards"}); });
+    setTimeout(() => { zap.innerHTML = ""; sparkOn = 0; }, 760);
   }
 
   /* counters */
@@ -802,6 +926,7 @@ footer a{color:rgba(255,255,255,.7)}
     i = Math.max(0, Math.min(pages.length - 1, i));
     if (i === idx){ place(true); return; }
     idx = i; lastNav = Date.now(); place(true); activate(i); flyTo(pages[i]);
+    root.classList.add("moving"); clearTimeout(go.t); go.t = setTimeout(() => root.classList.remove("moving"), DUR + 100);
     try { history.replaceState(null, "", "#" + pages[i].id); } catch(e){}
     dl({event:"section_view", section:pages[i].id});
   }
